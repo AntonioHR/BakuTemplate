@@ -1,0 +1,420 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GeneralUI_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 1db65317d8fbbea4d88b935d9672b1bc, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 5031899967859720476
+  m_TableData:
+  - m_Id: 153149190144
+    m_Localized: EMPTY BUTTON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278638571520
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 482255253504
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 620444987392
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10299048931328
+    m_Localized: Room Complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10505945559040
+    m_Localized: Failed!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1814539086016512
+    m_Localized: Start!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35495168067448832
+    m_Localized: Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497297842745344
+    m_Localized: WELCOME BACK,
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497475354079232
+    m_Localized: Laser Guy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35523828484878336
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524042159501312
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524204483260416
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35527911459467264
+    m_Localized: Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35528170860392448
+    m_Localized: Slot {0}
+    m_Metadata:
+      m_Items:
+      - rid: 5031899967859720476
+  - m_Id: 36513808690655232
+    m_Localized: Are you sure you want to delete this save slot?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554823745089536
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554950769586176
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37198707345010688
+    m_Localized: B.R.I.A.N.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37199137202450432
+    m_Localized: Boot the system and get to work!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37204192630616064
+    m_Localized: Login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39078586025979904
+    m_Localized: Applications
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39081081808826368
+    m_Localized: Workload
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39084973628010496
+    m_Localized: Log Out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39114652837687296
+    m_Localized: Emails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41605496845053952
+    m_Localized: Begin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42768464962072576
+    m_Localized: Select a Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44858108780425216
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860310521589760
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860464834228224
+    m_Localized: Restart Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860595910422528
+    m_Localized: Restart Chapter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860706547773440
+    m_Localized: Back to Workspace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46705738561040384
+    m_Localized: High Scores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46706040269910016
+    m_Localized: Chapter Complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736338005209088
+    m_Localized: Back to Workstation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736817992970240
+    m_Localized: 'Total deaths:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46737433364475904
+    m_Localized: 'Total Time:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46738096546852864
+    m_Localized: Colllected CDs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277561148059648
+    m_Localized: This is unavailable for now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277956784173056
+    m_Localized: Double click to Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418685892308992
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418823884910592
+    m_Localized: Attire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50419140093489152
+    m_Localized: This is where you can get to work!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50420561681526784
+    m_Localized: Leaving so soon?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52168347036889088
+    m_Localized: Collected CDs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180282558066688
+    m_Localized: You'll go back to the start of the room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180667427401728
+    m_Localized: You'll go back to the start of the chapter. CD and room unlock progress
+      will be kept
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52181097830100992
+    m_Localized: 'Your progress will be saved and you''ll be able to restart from
+      this room in the Workload app '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52441712280678400
+    m_Localized: Total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52829849687371776
+    m_Localized: Would you like to log out?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52856594759102464
+    m_Localized: Would you like to exit Laser Guy?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52886681986478080
+    m_Localized: Best Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52887155074609152
+    m_Localized: Lowest Deaths
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334803073347584
+    m_Localized: Collected CDs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334996388818944
+    m_Localized: Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55335226568028160
+    m_Localized: The sum of best scores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80806518884610048
+    m_Localized: Edit your settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80808184602112000
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810246358380544
+    m_Localized: EMPTY LABEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810529008332800
+    m_Localized: Audio Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81142863901437952
+    m_Localized: General Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81154677972348928
+    m_Localized: Video Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81165993701224448
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81167347719024640
+    m_Localized: CRT Filter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176447286718464
+    m_Localized: Full Screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176624978407424
+    m_Localized: Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180293736116224
+    m_Localized: Sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180452796706816
+    m_Localized: UI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83327444222160896
+    m_Localized: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83330061090369536
+    m_Localized: Join our discord to get the latest news and give us feedback!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83339859294892032
+    m_Localized: Thank you for playing the Laser Guy Demo! If you want, you can join
+      our discord and give us feedback and get the latest news
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83340138014781440
+    m_Localized: Open Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83612852638134272
+    m_Localized: You're about to open Discord externally. Continue?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86230807473500160
+    m_Localized: Click to enlarge picture and open gallery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86239946882887680
+    m_Localized: 'From: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86240083050967040
+    m_Localized: 'To: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88033197600223232
+    m_Localized: Missing Data to load attachment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88040741676724224
+    m_Localized: Select an email to read
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88072585742856192
+    m_Localized: CD found {cds_found}/{cds_required} from Chapter {chapter_index}
+    m_Metadata:
+      m_Items:
+      - rid: 5031899967859720476
+  - m_Id: 88747978028167168
+    m_Localized: Attachments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753406283821056
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753797398474752
+    m_Localized: Keep yourself up to date on company comms!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89774733992079360
+    m_Localized: Collecting CDs unlocks secret emails rewards!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89778216229089280
+    m_Localized: Emails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93397204418899968
+    m_Localized: Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666082599612416
+    m_Localized: B.R.I.A.N.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96009621917347840
+    m_Localized: Talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450462681051136
+    m_Localized: Missing Data
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450792105881600
+    m_Localized: Equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101452900163072000
+    m_Localized: Skin Select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101458774256463872
+    m_Localized: Customize your appearence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102569591542591488
+    m_Localized: Locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102570000923439104
+    m_Localized: CD found {0}/{1} from Chapter {2}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571094525292544
+    m_Localized: Unlock Chapter {2} to unlock skin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571292492247040
+    m_Localized: '[HOW TO UNLOCK?]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102574341168246784
+    m_Localized: LOCKED
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 5031899967859720476
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 35528170860392448
+        - id: 88072585742856192

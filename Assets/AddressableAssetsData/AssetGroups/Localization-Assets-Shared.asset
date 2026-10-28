@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Assets-Shared
+  m_GUID: 5657fb5b7bc1b734985a40fd74f93835
+  m_SerializeEntries:
+  - m_GUID: 1db65317d8fbbea4d88b935d9672b1bc
+    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/GeneralUI
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aeae003a9cc8a6249a6e0bac8239fdc5
+    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/YarnDialogue
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce5b086a2450efa439f74ac079bc2ed6
+    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/Emails
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9b59861965a07d42805e17c06e979c8
+    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/Items
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e110e340487495e46bd886305f30b10d
+    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/ChapterInfo
+      Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 177dac908ca26084bb08e9b5b506e7b8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6b641dfffe2366a4c8edcbeb1ecdeb9c, type: 2}
+    - {fileID: 11400000, guid: de410aa02bfb55647b36683b06631ae7, type: 2}

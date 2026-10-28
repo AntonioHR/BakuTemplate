@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 103e863f5c0347be8a512f431aaf5ec1, type: 3}
+  m_Name: Appearances Database
+  m_EditorClassIdentifier: 
+  data:
+  - {fileID: 11400000, guid: b765afedf723833498e7a2e9f1aad9ce, type: 2}
+  - {fileID: 11400000, guid: b3aebe45fe642774cbc1b7ea5a74d698, type: 2}
+  - {fileID: 11400000, guid: 0b27ea999664858449acb5794e3e92e7, type: 2}
+  - {fileID: 11400000, guid: a9cbaf478c2e86043ab8da37b3b27703, type: 2}
+  - {fileID: 11400000, guid: 5f26bf502206eea4e87cebdf3ca06cb4, type: 2}
+  - {fileID: 11400000, guid: 1b687ed7dc70eb246ad895028d122eeb, type: 2}
+  - {fileID: 11400000, guid: b7df78747796ec9458b859ce6d6d9d34, type: 2}
+  - {fileID: 11400000, guid: bcff92277321711458ea2538938b380b, type: 2}
+  - {fileID: 11400000, guid: 4f154256607221c43a42f11a08d32829, type: 2}

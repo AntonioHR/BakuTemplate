@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8620c058a9173b84a97d72ed5e94dbd7, type: 3}
+  m_Name: ZenjectDefaultSceneContractConfig
+  m_EditorClassIdentifier: Zenject-Editor::Zenject.Internal.DefaultSceneContractConfig
+  DefaultContracts:
+  - ContractName: Session
+    Scene: {fileID: 102900000, guid: 1da1391147ca06941b896ea4440fd9fa, type: 3}
+  - ContractName: Chapter
+    Scene: {fileID: 102900000, guid: b4d5cf06998b1c34abdfe81b3460d2d1, type: 3}

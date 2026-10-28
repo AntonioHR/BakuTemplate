@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd37bb5f15e54b5b8762d2caca20dfe2, type: 3}
+  m_Name: Display Set - Gamepad Buttons
+  m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.Input.InputInstruction.InputActionsIconDisplaySet
+  fallbackSet: {fileID: 0}
+  icons:
+    list: []
+    keyCollision: 0
+  platformIcons:
+    list: []
+    keyCollision: 0
+  xboxSeriesSpriteButtons: {fileID: 0}
+  switchSpriteButtons: {fileID: 0}
+  pS5SpriteButtons: {fileID: 0}

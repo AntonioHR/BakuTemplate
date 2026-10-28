@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18c5c6880f2b4026a35dc921435c2e44, type: 3}
+  m_Name: Tile Light Presets Asset
+  m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.Lighting.TileLightPresetsAsset
+  entries:
+  - id: orange
+    preset:
+      color: {r: 1, g: 0.41960785, b: 0, a: 1}
+      intensity: 1
+      falloff: 1.5
+      falloffStrength: 0.8
+  - id: blue
+    preset:
+      color: {r: 0, g: 0.9048233, b: 1, a: 1}
+      intensity: 1
+      falloff: 1.5
+      falloffStrength: 0.8
+  - id: purple
+    preset:
+      color: {r: 0.7315736, g: 0.3075471, b: 1, a: 1}
+      intensity: 1
+      falloff: 1.5
+      falloffStrength: 0.8

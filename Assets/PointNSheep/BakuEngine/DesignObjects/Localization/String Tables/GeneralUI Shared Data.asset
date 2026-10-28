@@ -1,0 +1,412 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: GeneralUI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: GeneralUI
+  m_TableCollectionNameGuidString: 1db65317d8fbbea4d88b935d9672b1bc
+  m_Entries:
+  - m_Id: 153149190144
+    m_Key: Button-Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278638571520
+    m_Key: MainMenu_StartGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 482255253504
+    m_Key: MainMenu_Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 620444987392
+    m_Key: MainMenu_Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10299048931328
+    m_Key: RoomFlow_WinMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10505945559040
+    m_Key: RoomFlow_FailMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1814539086016512
+    m_Key: RoomFlow_StartMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35495168067448832
+    m_Key: MainMenu_Credits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497297842745344
+    m_Key: MainMenu_Title_Welcome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497475354079232
+    m_Key: MainMenu_Title_Main
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35523828484878336
+    m_Key: SaveSlots_Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524042159501312
+    m_Key: SaveSlots_Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524204483260416
+    m_Key: SaveSlots_New
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35527911459467264
+    m_Key: SaveSlots_Chapter_Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35528170860392448
+    m_Key: SaveSlots_SlotIndex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36513808690655232
+    m_Key: SaveSlots_Delete_Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554823745089536
+    m_Key: Button-Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554950769586176
+    m_Key: Button-Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37198707345010688
+    m_Key: MainMenu_TooltipAny_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37199137202450432
+    m_Key: MainMenu_StartGame_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37204192630616064
+    m_Key: SaveSlot_PopupTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39078586025979904
+    m_Key: "DesktopMenu_Applications\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39081081808826368
+    m_Key: DesktopMenu_ChapterSelect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39084973628010496
+    m_Key: DesktopMenu_Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39114652837687296
+    m_Key: DesktopMenu_Emails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41605496845053952
+    m_Key: LevelSelect_ChapterStart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42768464962072576
+    m_Key: ChapterSelect_EmptyRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44858108780425216
+    m_Key: Pause_PopupTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860310521589760
+    m_Key: Pause_Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860464834228224
+    m_Key: Pause_RestartRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860595910422528
+    m_Key: Pause_RestartChapter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860706547773440
+    m_Key: Pause_ReturnToMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46705738561040384
+    m_Key: ChapterComplete_Scores_Header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46706040269910016
+    m_Key: ChapterComplete_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736338005209088
+    m_Key: ChapterComplete_Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736817992970240
+    m_Key: ChapterComplete_Info_TotalDeaths
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46737433364475904
+    m_Key: ChapterComplete_Info_TotalTime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46738096546852864
+    m_Key: ChapterComplete_CollectedCds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277561148059648
+    m_Key: MainMenu_Unavailable_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277956784173056
+    m_Key: MainMenu_Exit_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418685892308992
+    m_Key: DesktopMenu_Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418823884910592
+    m_Key: DesktopMenu_Clothing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50419140093489152
+    m_Key: DesktopMenu_ChapterSelect_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50420561681526784
+    m_Key: DesktopMenu_Exit_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52168347036889088
+    m_Key: Collectibles_PopupTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180282558066688
+    m_Key: Pause_RestartRoom_Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180667427401728
+    m_Key: Pause_RestartChapter_Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52181097830100992
+    m_Key: Pause_ReturnToMenu_Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52441712280678400
+    m_Key: ChapterComplete_Info_Totals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52829849687371776
+    m_Key: DesktopMenu_Exit_Confirmation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52856594759102464
+    m_Key: MainMenu_Quit_Confirmation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52886681986478080
+    m_Key: ChapterComplete_Info_Time_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52887155074609152
+    m_Key: ChapterComplete_Info_Deaths_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334803073347584
+    m_Key: ChapterComplete_Info_CDs_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334996388818944
+    m_Key: ChapterComplete_Info_Room_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55335226568028160
+    m_Key: ChapterComplete_Info_Total_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80806518884610048
+    m_Key: MainMenu_Settings_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80808184602112000
+    m_Key: Settings_PopupTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810246358380544
+    m_Key: Label-Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810529008332800
+    m_Key: Settings_Audio_Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81142863901437952
+    m_Key: Settings_General_Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81154677972348928
+    m_Key: Settings_Video_Label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81165993701224448
+    m_Key: Settings_Audio_MusicVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81167347719024640
+    m_Key: Settings_Video_CrtFilter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176447286718464
+    m_Key: Settings_General_FullScreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176624978407424
+    m_Key: Settings_General_Vibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180293736116224
+    m_Key: Settings_Audio_SfxVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180452796706816
+    m_Key: Settings_Audio_UIVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83327444222160896
+    m_Key: DesktopMenu_Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83330061090369536
+    m_Key: MainMenu_Discord_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83339859294892032
+    m_Key: DesktopMenu_PlaytestFinished_Popup_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83340138014781440
+    m_Key: DesktopMenu_Discord_Popup_Ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83612852638134272
+    m_Key: DesktopMenu_Discord_Popup_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86230807473500160
+    m_Key: EmailsPopup_Attachment_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86239946882887680
+    m_Key: EmailsPopup_AddressHeader_From
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86240083050967040
+    m_Key: EmailsPopup_AddressHeader_To
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88033197600223232
+    m_Key: EmailsPopup_LockedEmail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88040741676724224
+    m_Key: EmailsPopup_NoSelection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88072585742856192
+    m_Key: EmailsPopup_LockedEmail_Progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88747978028167168
+    m_Key: EmailsPopup_Attachments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753406283821056
+    m_Key: Settings_General_Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753797398474752
+    m_Key: MainMenu_Email_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89774733992079360
+    m_Key: ChapterComplete_CollectibleBar_Tooltip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89778216229089280
+    m_Key: EmailsPopup_PopupTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93397204418899968
+    m_Key: Settings_General_ControllerVibration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666082599612416
+    m_Key: CharName_Brian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96009621917347840
+    m_Key: "DesktopMenu_BrianInfo\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450462681051136
+    m_Key: SkinSelect_LockedSkin_Header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450792105881600
+    m_Key: SkinSelect_Equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101452900163072000
+    m_Key: SkinSelect_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101458774256463872
+    m_Key: MainMenu_Clothing_Tooltip_Content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102569591542591488
+    m_Key: SkinSelect_LockedSkin_Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102570000923439104
+    m_Key: SkinSelect_LockedSkin_UnlockWithCD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571094525292544
+    m_Key: SkinSelect_LockedSkin_UnlockWithChapter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571292492247040
+    m_Key: SkinSelect_LockedSkin_UnlockGeneric
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102574341168246784
+    m_Key: SkinSelect_LockedSkin_Name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5186050197038301591
+  references:
+    version: 2
+    RefIds:
+    - rid: 5186050197038301591
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1767991697123

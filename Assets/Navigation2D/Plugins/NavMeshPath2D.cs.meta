@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 5e0bd8adcd5f2439bbb0e73c91bbe1d3
+timeCreated: 1485248848
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/Plugins/NavMeshPath2D.cs
+  uploadId: 474195

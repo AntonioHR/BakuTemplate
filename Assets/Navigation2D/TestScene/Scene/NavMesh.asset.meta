@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0367b5cb35ae64e10bbe52ce3c237765
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 23800000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/TestScene/Scene/NavMesh.asset
+  uploadId: 474195

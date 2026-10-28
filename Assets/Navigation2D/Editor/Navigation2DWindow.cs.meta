@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 288374bd6ef0fbc4b83ace51de62ffa0
+timeCreated: 1482661876
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/Editor/Navigation2D.cs
+  uploadId: 474195

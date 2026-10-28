@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 1b65b7278518430482ba558962c6285d
+timeCreated: 1641729897
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/AssemblyInfo.cs
+  uploadId: 474195

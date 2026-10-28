@@ -1,0 +1,5859 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: YarnDialogue_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: aeae003a9cc8a6249a6e0bac8239fdc5, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 75970324568944640
+    m_Localized: 'Harold: <wave>Hmmmm</wave>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721856
+    m_Localized: 'Harold: Nem acredito. Finalmente sou um profisional dos jogos!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721857
+    m_Localized: 'Harold: <bounce>Hihihi</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721858
+    m_Localized: 'Harold: Vou mostrar que o chefe pode contar comigo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721859
+    m_Localized: "Harold: S\xF3 terminar esse documento aqui e-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721860
+    m_Localized: 'Pliny: Ei, <color={0}>Harold</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721861
+    m_Localized: 'Pliny: QA acabou de mandar outra leva de bugs...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721862
+    m_Localized: "Pliny: Eu ainda t\xF4 preso com os de ontem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721863
+    m_Localized: "Harold: Eita, <dangle>perd\xE3o</dangle>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721864
+    m_Localized: 'Harold: Pego eles assim que terminar essa tarefa...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721865
+    m_Localized: 'Harold: <color={0}>Max</color> pediu minha ajuda.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721866
+    m_Localized: 'Pliny: [fade]Falando nele...[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721867
+    m_Localized: 'Maximus: [size]<color={0}>Harold</color>![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721868
+    m_Localized: 'Harold: Opa! <bounce>Oi <color={0}>Max</color></bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721869
+    m_Localized: 'Harold: O documento vai ficar-'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721870
+    m_Localized: 'Maximus: Esquece isso.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721871
+    m_Localized: "Maximus: A gente t\xE1 precisando de voc\xEA no meu escrit\xF3rio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721872
+    m_Localized: 'Pliny: Cara, que falta faz o <color={0}>Cone</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721873
+    m_Localized: "Pliny: [fade]Mas enfim[/fade], voc\xEA provavelmente tem que ir
+      logo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721874
+    m_Localized: 'Pliny: Melhor ir logo, hein.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721875
+    m_Localized: "Daenyra: P\xF3s-lan\xE7amento. Bora <wave>carai</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721876
+    m_Localized: 'Daenyra: [size]<incr>Jogos<incr>![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721877
+    m_Localized: 'Harold: A gente?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721878
+    m_Localized: 'Harold: A gente quem?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721879
+    m_Localized: "Daenyra: <wave>Carai</wave>, ele sabe que voc\xEA n\xE3o tava nos
+      bugs?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721880
+    m_Localized: 'Harold: Sim!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721881
+    m_Localized: 'Vicky: <color={0}>Max</color> veio por aqui.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721882
+    m_Localized: "Vicky: A porta atr\xE1s de mim t\xE1 pifada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721883
+    m_Localized: "Brad: Discos de laser s\xE3o o armazenamento do futuro!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721884
+    m_Localized: "Hunter: Vai ver se eu t\xF4 na esquina."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721885
+    m_Localized: 'Preston: Fico passado com o tanto de papel que a gente ainda usa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721886
+    m_Localized: "Diane: Ao entrar no refeit\xF3rio, voc\xEA concorda com os nossos
+      Termos de Servi\xE7o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721887
+    m_Localized: "Diane: Uso de Glu-Gluten \xE9 estritamente proibido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721888
+    m_Localized: "Diane: Todos os sabores de Hyper s\xE3o permitidos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721889
+    m_Localized: "Diane: Gr\xE3os Sint\xE9ticos Classe-B s\xE3o estritamente proibidos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721890
+    m_Localized: "Diane: Prote\xEDna abissal \xE9 estritamente proibida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721891
+    m_Localized: "Diane: Alimentos de odores fortes s\xE3o estritamente proibidos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721892
+    m_Localized: "Mace: D\xE1 pra ver o planeta central daqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721893
+    m_Localized: "Mace: Capital Prime est\xE1 reluzente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721894
+    m_Localized: "Lydia: Como \xE9 que \xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721895
+    m_Localized: "Grant: <color={0}>Gui\xF4m</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721896
+    m_Localized: 'Lydia: E o que que eu disse?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721897
+    m_Localized: 'Grant: <color={0}>Guilhome</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721898
+    m_Localized: "Lydia: Como \xE9 que \xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721899
+    m_Localized: "Grant: <color={0}>Cr\xE8vec\u0153ur</color>. <bounce>Cr</bounce>!
+      <bounce>Crrr</bounce>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721900
+    m_Localized: 'Lydia: E o que que eu disse?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721901
+    m_Localized: 'Grant: <color={0}>Creve Cru</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721902
+    m_Localized: "Maximus: \xD3 ele a\xED!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721903
+    m_Localized: "Maximus: Mano, voc\xEA j\xE1 conhece o <color={0}>Harold</color>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721904
+    m_Localized: "Guillaume: Esse \xE9 o novato, n\xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721905
+    m_Localized: "Harold: Sr  <color={0}>Crevecour</color>! Prazer em conhec\xEA-lo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721906
+    m_Localized: "Guillaume: Voc\xEA \xE9 da fam\xEDlia agora, <color={0}>Harold</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721907
+    m_Localized: 'Guillaume: Eu posso ser o CEO, mas...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721908
+    m_Localized: 'Guillaume: Aqui na Sovereign Entertainment isso significa [rot]<bounce>C</bounce>ara
+      do <bounce>E</bounce>ntretenimento <bounce>O</bounce>usado[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721909
+    m_Localized: 'Maximus: <bounce>Hahaha</bounce>! Muito foda, mano!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721910
+    m_Localized: 'Harold: Sim, sim!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721911
+    m_Localized: 'Harold: <pend>Ousado</pend>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721912
+    m_Localized: 'Maximus: Mas enfim, <color={0}>Harold</color>, precisamos de um
+      prazo pros fixes daqueles bugs.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721913
+    m_Localized: "Maximus: Voc\xEA sabe que \xE9 urgente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721914
+    m_Localized: 'Harold: Mas...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721915
+    m_Localized: 'Harold: Eu tava trabalhando nos documentos-'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721916
+    m_Localized: 'Maximus: A gente tem um sistema de prioridades, <color={0}>Harold</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721917
+    m_Localized: "Maximus: Todo mundo usa, e voc\xEA tamb\xE9m deveria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721918
+    m_Localized: 'Harold: <shake>Ai ai ai</shake>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721919
+    m_Localized: 'Guillaume: Francamente, <color={0}>Harold</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721920
+    m_Localized: 'Guillaume: Tem que saber <wave>jogar em equipe</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721921
+    m_Localized: "Harold: <shake>Co</shake>...<shake>Com licen\xE7a</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721922
+    m_Localized: "Harold: [rdir]<shake>N\xE3o t\xF4 me sentindo muito</shake>[/rdir]-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721923
+    m_Localized: 'Maximus: [size]EITA!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721924
+    m_Localized: "Guillaume: Mas o gr\xE1fico t\xE1 apontando pra baixo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721925
+    m_Localized: 'Maximus: Por causa dos bugs, mano.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721926
+    m_Localized: "Maximus: Voc\xEA viu isso?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721927
+    m_Localized: 'Maximus: <bounce>Hahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721928
+    m_Localized: 'Maximus: <bounce>Hahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721929
+    m_Localized: "Diane: \xC9 proibido usar lasers no refeit\xF3rio!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721930
+    m_Localized: "Mace: Essas janelas n\xE3o abrem."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721931
+    m_Localized: "Mace: Voc\xEA devia procurar a varanda..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721932
+    m_Localized: "Lydia: Esse laser \xE9 um perigo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721933
+    m_Localized: 'Grant: Prerigo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721934
+    m_Localized: "Lydia: Eu n\xE3o quero virar casualidade!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721935
+    m_Localized: 'Grant: Casual? Idade?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721936
+    m_Localized: 'Harold: Eu <shake>preciso</shake> de ar...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721937
+    m_Localized: 'Mace: Opa, Vai indo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721938
+    m_Localized: 'Vicky: Um <wiggle><color={0}>Laser</color></wiggle>?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721939
+    m_Localized: "Vicky: Voc\xEA \xE9 um daqueles do espectro infravermelho..? [size]<wiggle>Credo</wiggle>.[/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721940
+    m_Localized: 'preston: Ei!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721941
+    m_Localized: "preston: Voc\xEA disse <color={0}>laser</color>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721942
+    m_Localized: 'preston: Um <color={0}>laser</color> ia consertar essa bateria.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721943
+    m_Localized: 'Brad: Cuidado com esse <color={0}>laser</color>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721944
+    m_Localized: "Hunter: N\xE3o venha por aqui!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721945
+    m_Localized: 'Preston: [size]<shake>Ahhh</shake>!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721946
+    m_Localized: "Vicky: V\xE1 recarregar a bateria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721947
+    m_Localized: 'Vicky: Finalmente! A porta abriu.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721948
+    m_Localized: 'Vicky: Por aqui pra varanda.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721949
+    m_Localized: 'Vicky: Vai seguindo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721950
+    m_Localized: "Sloane: N\xE3o \xE9 muito cedo no ano fiscal pra um chilique, <color={0}>Harold</color>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721951
+    m_Localized: 'Sloane: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721952
+    m_Localized: 'Sloane: Eu tava brincando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721953
+    m_Localized: 'Priya: Tem creds faltando.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721954
+    m_Localized: "Chad: Mas as contas t\xE3o batendo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721955
+    m_Localized: "Priya: N\xE3o tem como!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721956
+    m_Localized: "Chad: As contas t\xE3o batendo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721957
+    m_Localized: 'Priya: Checa de novo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721958
+    m_Localized: "Chad: [size]N\xE3o![/size] Eu tava lendo isso a\xED!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721959
+    m_Localized: 'Priya: Continua olhando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721960
+    m_Localized: "Priya: Isso n\xE3o ajuda!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721961
+    m_Localized: "Fatima: Outro piroman\xEDaco doido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721962
+    m_Localized: "Fatima: Par\xF4!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721963
+    m_Localized: "Sergei: Nosso pr\xF3ximo jogo vai ter as part\xEDculas de fogo
+      mais [rot]realistas[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721964
+    m_Localized: 'Kenji: <shake>Apaga isso</shake>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721965
+    m_Localized: "Sergei: N\xE3o! Eu n\xE3o consigo ver-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721966
+    m_Localized: "Sergei: Ah, mas essa [fade]<fade>fuma\xE7a</fade>[/fade]..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721967
+    m_Localized: "Sergei: Ai! T\xE1 queimando!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721968
+    m_Localized: "Kenji: Isso \xE9 <shake>doidera</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721969
+    m_Localized: "Kenji: \xC9 o que?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721970
+    m_Localized: 'Gary: A gente tem que contratar mais...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721971
+    m_Localized: "Gary: Aqueles caras t\xE3o vadiando?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721972
+    m_Localized: "Gary: Voc\xEA t\xE1 vadiando?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721973
+    m_Localized: "Jill: Mas o level j\xE1 t\xE1 todo pronto!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721974
+    m_Localized: "Jill: Reescrever \xE9 mais barato!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721975
+    m_Localized: 'Ernest: Isso vai contra a <bounce>lore estabelecida</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721976
+    m_Localized: 'Ernest: Deixa eu consertar o level!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721977
+    m_Localized: "Bjorn: Discuss\xF5es e agora <color={0}>lasers</color>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721978
+    m_Localized: 'Bjorn: Que dia <pend>produtivo</pend>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721979
+    m_Localized: "Chen: N\xE3o aguento tudo isso!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721980
+    m_Localized: "Chen: Esse cara pra l\xE1 e pra c\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721981
+    m_Localized: 'Chen: ...Nem um minuto de paz!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721982
+    m_Localized: 'Lily: <shake><color={0}>Laser</color></shake>?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721983
+    m_Localized: "Lily: Na frente dos candidatos n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721984
+    m_Localized: 'Lily: <color={0}>Harold</color>, se controla.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721985
+    m_Localized: "Lily: Tudo est\xE1 sob controle..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721986
+    m_Localized: 'Zoe: ...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721987
+    m_Localized: 'Trent: ...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721988
+    m_Localized: 'Marcus: Uh, a pizza do Fred chegou.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721989
+    m_Localized: 'Speaker: Fatias do Fred ou Pizza by Fred?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721990
+    m_Localized: "Marcus: D\xE1 no mesmo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721991
+    m_Localized: "Speaker: Tem uma diferen\xE7a muito grande,"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721992
+    m_Localized: "Speaker: Os ingredientes s\xE3o diferentes,"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721993
+    m_Localized: "Speaker: O gosto \xE9 diferente,"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721994
+    m_Localized: "Marcus: Tsc... N\xE3o \xE9 mais problema meu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721995
+    m_Localized: "Zoe: J\xE1 vi coisa pior..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721996
+    m_Localized: "Trent: Pelo menos eles t\xE3o contratando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721997
+    m_Localized: 'Yuri: Ah, cara...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721998
+    m_Localized: "Yuri: Quem t\xE1 fuma\xE7ando \xE9 tu! Eu n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585721999
+    m_Localized: "Victor: [size]Uau[/size], <color={0}>Harold</color> t\xE1 no modo
+      festa!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722000
+    m_Localized: "Victoria: A festa de niver \xE9 pelo <incr>teleportador</incr>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722001
+    m_Localized: "Victoria: Essa pizza t\xE1 massa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722002
+    m_Localized: 'Victor: Gosto mais de pizza do que de festa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722003
+    m_Localized: "Daigo: N\xE3o! A TV n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722004
+    m_Localized: "Justin: N\xE3o! J\xE1 tava ganha!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722005
+    m_Localized: 'Brad: Bloqueia! BLOQUEIA!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722006
+    m_Localized: "Luke: INACREDIT\xC1VEL!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722007
+    m_Localized: "Daigo: EI! N\xE3o consigo ver!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722008
+    m_Localized: "Justin: Voc\xEA n\xE3o \xE9 transparente!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722009
+    m_Localized: "Justin: Isso \xE9 trapa\xE7a!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722010
+    m_Localized: 'Oswald: Passando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722011
+    m_Localized: 'Rocky: Ei! Eu tava ganhando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722012
+    m_Localized: 'Hiroshi: Mentira! Eu que tava ganhando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722013
+    m_Localized: 'Sven: Esse <color={0}>laser</color> arruinou nossa jogada.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722014
+    m_Localized: "Axel: Isso \xE9 sabotagem!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722015
+    m_Localized: 'Thorsten: Cuidado! <color={0}>Laser</color>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722016
+    m_Localized: 'Thorsten: Cuidado!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722017
+    m_Localized: "Xavier: Pelo menos aponta isso pros m\xF3veis de <color={0}>Onyx</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722018
+    m_Localized: 'Lisa: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722019
+    m_Localized: 'Morgana: TI, faz isso...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722020
+    m_Localized: 'Morgana: TI, faz aquilo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722021
+    m_Localized: "Bea: Madeira quebra f\xE1cil."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722022
+    m_Localized: "Bea: N\xE3o! Isso \xE9 madeira!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722023
+    m_Localized: "Maximus: N\xE3o, n\xE3o, n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722024
+    m_Localized: 'Maximus: Desenha uma arma gostosona!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722025
+    m_Localized: 'GeNova: Ok...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722026
+    m_Localized: "Maximus: Os [rot]caras[/rot] t\xE3o fazendo melhor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722027
+    m_Localized: "KDawg: Em mim n\xE3o! Joga o laser no cara de <color={0}>onyx</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722028
+    m_Localized: 'RadBrad: Joga o laser no maluco de <color={0}>onyx</color>. Ele
+      gosta.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722029
+    m_Localized: "Rex: N\xE3o tem gra\xE7a!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722030
+    m_Localized: 'Artie: Esqueci meu gorro...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722031
+    m_Localized: 'Diego: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722032
+    m_Localized: 'Turbo: Ahh!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722033
+    m_Localized: 'Cody: Sou <color={0}>duro feito pedra</color>. <bounce>hahaha</bounce>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722034
+    m_Localized: "Dante: Voc\xEA a\xED... Vadiando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722035
+    m_Localized: "Dante: Voc\xEA a\xED... De um lado pro outro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722036
+    m_Localized: "Dante: Voc\xEA a\xED... Soltando laser."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722037
+    m_Localized: "Dante: Devo avisar que t\xF4 anotando tudo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722038
+    m_Localized: 'Dante: AGH!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722039
+    m_Localized: 'Sam: Ih!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722040
+    m_Localized: 'Jack: Eu vou explodir!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722041
+    m_Localized: 'Daenyra: <color={0}>Harold</color>? Que [size]porra[/size]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722042
+    m_Localized: "Daenyra: \xC9 melhor fazer uma pausa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722043
+    m_Localized: "Harold: <shake>T\xF4 tentaaando</shake>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722044
+    m_Localized: 'Daenyra: Na maciota.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722045
+    m_Localized: 'Daenyra: Faz uma pausa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722046
+    m_Localized: 'Kenny: Tira esse laser daqui!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722047
+    m_Localized: 'Archer: ZONA DE PERIGO!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722048
+    m_Localized: "Gree: Luz vermelha piscando. N\xE3o \xE9 um bom sinal."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722049
+    m_Localized: 'Gree: Esses devkits podem explodir.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722050
+    m_Localized: 'Darman: CUIDADO!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722051
+    m_Localized: "Darman: Me explode n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722052
+    m_Localized: 'Sev: Que perigo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722053
+    m_Localized: 'Marlo: [rot]SINISTRO![/rot]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722054
+    m_Localized: 'Hellen: Cabras botam ovos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722055
+    m_Localized: "Mark: <bounce>Haha</bounce>. \xC9 isso a\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722056
+    m_Localized: "Mark: Imagina que voc\xEA \xE9 uma gangorra-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722057
+    m_Localized: 'Hellen: Eu vou te bater.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722058
+    m_Localized: "Irving: Eu n\xE3o t\xF4 cochilando!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722059
+    m_Localized: 'Carlton: [size]A gente devia fazer um sindicato[/size]!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722060
+    m_Localized: "Carlton: N\xF3s temos direitos!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722061
+    m_Localized: "Carlton: Eles t\xEAm que respeitar a gente!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722062
+    m_Localized: 'Bob: Queremos geladeiras que prestem!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722063
+    m_Localized: "Rowland: QA tamb\xE9m precisa de Qualidade!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722064
+    m_Localized: "Hidetoshi: T\xF4 com sede..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722065
+    m_Localized: 'Lapin: Que absurdo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722066
+    m_Localized: 'Kevin: <wave>Ooh</wave>! Os Hyper drinks voltaram!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722067
+    m_Localized: 'Carlton: Camaradas? O sindicato..!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722068
+    m_Localized: 'Hidetoshi: Eu quero o Hyper rosa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722069
+    m_Localized: 'Kevin: Valeu, <color={0}>Harold</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722070
+    m_Localized: 'Darryl: Desce da mesa...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722071
+    m_Localized: "Kurt: Eu vou dedurar essa hist\xF3ria de sindicato."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722072
+    m_Localized: "Kurt: Eu vou te dedurar tamb\xE9m!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722073
+    m_Localized: 'James: Uma pegadinha com laser?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722074
+    m_Localized: "Andrew: Eu t\xF4 te irritando?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722075
+    m_Localized: 'Toby: Volte ao trabalho.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722076
+    m_Localized: 'Oscar: Um dia eu vou simplesmente pedir as contas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722077
+    m_Localized: "Angela: Eu tamb\xE9m t\xF4 com dor de cabe\xE7a."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722078
+    m_Localized: 'Kelly: Para de me assediar!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722079
+    m_Localized: "Ryan: N\xE3o comecem inc\xEAndios..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722080
+    m_Localized: "Gabe: Eu vou te dar um golpe de karat\xEA!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722081
+    m_Localized: "Janet: Voc\xEA queimou, voc\xEA paga."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722082
+    m_Localized: 'Zack: Uau! Estamos trabalhando com lendas aqui.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722083
+    m_Localized: "Zack: Olha ele l\xE1!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722084
+    m_Localized: "Ian: Eu j\xE1 devia estar aposentado..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722085
+    m_Localized: "Appo: Isso d\xF3i por dentro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722086
+    m_Localized: 'Appo: Eu tenho sentimentos, sabia?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722087
+    m_Localized: 'Ophelia: Ugh!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722088
+    m_Localized: 'Shawn: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722089
+    m_Localized: 'Gideon: Obrigado por ligar para a Sovereign Entertainment.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722090
+    m_Localized: "Gideon: Aqui \xE9 Gideon, como posso ajudar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722091
+    m_Localized: "Anton: Aqui \xE9 Anton, como posso ajudar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722092
+    m_Localized: "Gideon: Sim, nossa equipe est\xE1 trabalhando nisso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722093
+    m_Localized: "Gideon: Sua liga\xE7\xE3o \xE9 muito importante para n\xF3s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722094
+    m_Localized: "Anton: Sim, nossa equipe est\xE1 trabalhando nisso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722095
+    m_Localized: "Anton: Sua liga\xE7\xE3o \xE9 muito importante para n\xF3s."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722096
+    m_Localized: 'Leon: Meus arquivos!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722097
+    m_Localized: "Leon: Como voc\xEA p\xF4de?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722098
+    m_Localized: "Leon: Como voc\xEA p\xF4de?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722099
+    m_Localized: 'Harold: <shake>Desculpa</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722100
+    m_Localized: 'Gabriel: Pizza'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722101
+    m_Localized: 'Duncan: Break'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722102
+    m_Localized: 'Gabriel: Pizza'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722103
+    m_Localized: 'Duncan: Break'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722104
+    m_Localized: "Gabriel: T\xF4 cheio!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324585722105
+    m_Localized: "Duncan: T\xF4 empanturrado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916160
+    m_Localized: 'Bel: Para com isso.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916161
+    m_Localized: 'Bel: Se controla!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916162
+    m_Localized: "Jeremy: N\xE3o d\xE1 pra lidar com lasers agora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916163
+    m_Localized: "Jeremy: O console t\xE1 com defeito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916164
+    m_Localized: 'Jeremy: Como eles podem nos culpar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916165
+    m_Localized: 'Rose: Passando!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916166
+    m_Localized: "Benjamin: Eu t\xF4 andando aqui!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916167
+    m_Localized: 'Joaquim: Cuidado!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916168
+    m_Localized: "Beau: Os arquivos n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916169
+    m_Localized: "Joaquim: <shake>N\xE3\xE3\xE3\xE3o</shake>!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916170
+    m_Localized: "Joaquim: O Leon vai ficar t\xE3o triste..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916171
+    m_Localized: 'Beau: O Leon vai ficar arrasado.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916172
+    m_Localized: 'Teddy: [size]Opaa![/size] <wave>Maifrend</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916173
+    m_Localized: 'Teddy: [fade]Fica suave![/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916174
+    m_Localized: "Teddy: Minha \xFAltima track \xE9 <wave>um estouro</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916175
+    m_Localized: "Teddy: O briefing foi: [fade]uma trilha sonora que \xE9 um estouro.[/fade]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916176
+    m_Localized: 'Teddy: <wave>Maifreeend</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916177
+    m_Localized: "Rahim: \xC9 por causa do formato do arquivo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916178
+    m_Localized: 'Bly: Transformou todos os devkits em bombas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916179
+    m_Localized: 'Cameron: A gente de fato pediu uma trilha que fosse um estouro...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916180
+    m_Localized: 'Ernest: Que <color={0}>laser</color> foda! Igualzinho ao meu personagem
+      de <bounce>RPG</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916181
+    m_Localized: "Ernest: O nome dele \xE9 Xzztryk."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916182
+    m_Localized: 'Ari: sim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916183
+    m_Localized: "Ernest: O background dele \xE9 o seguinte..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916184
+    m_Localized: 'Ari: tendi...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916185
+    m_Localized: "Ernest: Na \xFAltima sess\xE3o ele fez tal..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916186
+    m_Localized: 'Ari: uhum...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916187
+    m_Localized: 'Yago: Primeiro um boca frouxa,'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916188
+    m_Localized: 'Yago: Agora um olho laser...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916189
+    m_Localized: "Yago: Como \xE9 que eu vou conseguir trabalhar assim?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916190
+    m_Localized: 'Eliot: [size]Ei,[/size] tava fechado por um motivo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916191
+    m_Localized: "Eliot: A gente t\xE1 tentando trabalhar aqui!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916192
+    m_Localized: 'Hirohiko: Tsc, <pend>maravilha</pend>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916193
+    m_Localized: 'Ernest: Abriu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916194
+    m_Localized: 'Ernest: Deixa eu te falar do meu personagem!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916195
+    m_Localized: 'Hirohiko: ...<pend>Ok</pend>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916196
+    m_Localized: "Ernest: O nome dele \xE9 Xzztryk."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916197
+    m_Localized: 'Hirohiko: sim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916198
+    m_Localized: "Ernest: O background dele \xE9 o seguinte..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916199
+    m_Localized: 'Hirohiko: sei....'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916200
+    m_Localized: "Ernest: Na \xFAltima sess\xE3o ele fez tal..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916201
+    m_Localized: 'Hirohiko: Massa...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916202
+    m_Localized: 'Tristan: Status?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916203
+    m_Localized: "Moses: Brian t\xE1 online."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916204
+    m_Localized: "Frank: O servidor do Bullets t\xE1 online."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916205
+    m_Localized: "Buzz: A p\xE1gina da loja caiu!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916206
+    m_Localized: "Cecil: E quem \xE9 esse Brian afinal?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916207
+    m_Localized: 'Maximus: <color={0}>Harold</color>?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916208
+    m_Localized: 'Maximus: Tira esse laser daqui!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916209
+    m_Localized: "Maximus: N\xC3O!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916210
+    m_Localized: "Maximus: O Brian t\xE1 bem?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916211
+    m_Localized: "Maximus: O Brian t\xE1 bem?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916212
+    m_Localized: "Kurt: Eu n\xE3o consigo ver nada!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916213
+    m_Localized: "B.R.I.A.N.: sem fun\xE7\xF5es danificadas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916214
+    m_Localized: "B.R.I.A.N.: Sua Rede de Assist\xEAncia est\xE1 pronta para ajudar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916215
+    m_Localized: 'B.R.I.A.N.: :)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916216
+    m_Localized: 'B.R.I.A.N.: :D'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916217
+    m_Localized: 'B.R.I.A.N.: :O'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916218
+    m_Localized: 'Nicolai: Tem gente tentando trabalhar aqui.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916219
+    m_Localized: "Adam: O servidor do B:HH t\xE1 lagando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916220
+    m_Localized: 'Adam: Bora consertar esse lag!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916221
+    m_Localized: "Godric: Esse \xE9 meu emprego dos sonhos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916222
+    m_Localized: "Rajab: Testar \xE9 Jogar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916223
+    m_Localized: "Julius: Jogar \xE9 Testar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916224
+    m_Localized: 'Randolph: Um pouco de privacidade, faz favor!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916225
+    m_Localized: 'Isaiah: Afirmativo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916226
+    m_Localized: "Tyrone: \xD3ia bomba!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916227
+    m_Localized: 'Vanesa: A bomba foi plantada.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916228
+    m_Localized: "Stepan: Esse trabalho n\xE3o \xE9 um jogo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916229
+    m_Localized: "Ademir: Eles t\xE3o s\xF3 jogando?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916230
+    m_Localized: "Patrik: Vamos levar isso a s\xE9rio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916231
+    m_Localized: "Conor: A fila de input t\xE1 causando o atraso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916232
+    m_Localized: "Ismahel: O qu\xEA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916233
+    m_Localized: "Martha: Eu n\xE3o entendi nada..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916234
+    m_Localized: 'Wagner: Mas que por-'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916235
+    m_Localized: 'Wagner: Lag na vida real?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916236
+    m_Localized: "Helder: \xC0s vezes isso vira uma Lan House."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916237
+    m_Localized: "Blake: Pelo menos o jogo \xE9 divertido, n\xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916238
+    m_Localized: 'Speaker: Ele chegou e fritou tudo no laser...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916239
+    m_Localized: "Jos\xE9: Sim. T\xF4 vendo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916240
+    m_Localized: "Hugh: Teve esta\xE7\xF5es de trabalho destru\xEDda e tudo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916241
+    m_Localized: "Cliff: Quem poderia ser o respons\xE1vel?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916242
+    m_Localized: 'Hugh: Um "incidente com laser" atrasou a arte de marketing.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916243
+    m_Localized: "Cliff: N\xE3o me diga..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916244
+    m_Localized: "Reynaldo: N\xE3o temos nem perto da quantidade necess\xE1ria de
+      Standees."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916245
+    m_Localized: "Reynaldo: Esse \xE9 o nosso estoque!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916246
+    m_Localized: "Reynaldo: T\xE1 tirando onda!?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916247
+    m_Localized: 'Reynaldo: Me diz que pelo menos sobrou um...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916248
+    m_Localized: "Dillon: Bullets: Hit Hard t\xE1 nos trending topics!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916249
+    m_Localized: "Dillon: N\xFAmeros de streaming nas alturas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916250
+    m_Localized: "Santana: Regra 34... J\xE1?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916251
+    m_Localized: "Cesar: Tenho que fingir que t\xF4 ocupado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916252
+    m_Localized: 'Faheem: Esse corre-corre me deixa tonto...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916253
+    m_Localized: 'Geronimo: Precisamos vender mais merch.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916254
+    m_Localized: 'Titus: Vamos inundar o mercado!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916255
+    m_Localized: "Geronimo: A escassez \xE9 boa, na verdade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916256
+    m_Localized: "Titus: Vamos dizer que \xE9 Edi\xE7\xE3o Limitada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916257
+    m_Localized: 'Finn: <bounce>Hihihi</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916258
+    m_Localized: "Poe: Que barulho \xE9 esse?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916259
+    m_Localized: "Finn: [size]Xiu![/size] Tem algu\xE9m aqui!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916260
+    m_Localized: 'Finn: Eita!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916261
+    m_Localized: "Harold: Eu n\xE3o vi nada!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916262
+    m_Localized: "Pamela: O <color={0}>Maximus</color> t\xE1 te procurando, <color={1}>Harold</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916263
+    m_Localized: "Pamela: Cheiro engra\xE7ado vindo da varanda..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916264
+    m_Localized: "Sherman: Uau! Entrada dram\xE1tica!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916265
+    m_Localized: "Sherman: Vamos continuar a apresenta\xE7\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916266
+    m_Localized: "Sherman: As informa\xE7\xF5es da empresa s\xE3o sens\xEDveis. Confidenciais..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916267
+    m_Localized: "Sherman: ...Os n\xFAmeros de sal\xE1rio tamb\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916268
+    m_Localized: "Sherman: Todos os novatos t\xEAm que assinar um documento."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916269
+    m_Localized: "Sherman: Voc\xEA sabe o que \xE9 NDA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916270
+    m_Localized: 'Guillaume: uh-hoo-hoo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916271
+    m_Localized: 'Guillaume: Granagranagrana!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916272
+    m_Localized: "Hannah: O Sr. <color={0}>Cr\xE8vec\u0153ur</color> t\xE1 ocupado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916273
+    m_Localized: 'Harold: <shake>Eeeeeei</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916274
+    m_Localized: "Harold: <shake>Algu\xE9m aqui</shake>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916275
+    m_Localized: "Harold: \xC9 mole..? \"<wave>Sistema de Prioridades</wave>\"..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916276
+    m_Localized: 'Harold: [size]Meteu essa![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916277
+    m_Localized: 'Harold: Como que eu vou priorizar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916278
+    m_Localized: 'Harold: O <color={0}>Max</color> sempre fica tipo, "<wave>faz isso
+      agora</wave>!"'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916279
+    m_Localized: 'Harold: <shake>Ugh</shake>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916280
+    m_Localized: "Harold: Ser\xE1 que essa fuma\xE7a \xE9 segura?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916281
+    m_Localized: "Harold: Isso n\xE3o vai me matar, <shake>n\xE9</shake>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916282
+    m_Localized: "Harold: <shake>Ai ai ai</shake>! Por que essas janelas n\xE3o abrem?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916283
+    m_Localized: "Harold: <shake>O</shake>-<shake>Ol\xE1</shake>..?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916284
+    m_Localized: "Harold: [fade]Ningu\xE9m aqui..?[/fade]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916285
+    m_Localized: 'Harold: [size]POXA![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916286
+    m_Localized: "Harold: Por que isso t\xE1 acontecendo comigoooo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916287
+    m_Localized: 'Harold: Tem altos Hyper Drinks aqui...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916288
+    m_Localized: 'Harold: Eu bebi <incr>duas latas de Hyper</incr> mais cedo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916289
+    m_Localized: "Harold: Ser\xE1 por isso que eu t\xF4 com <color={0}><shake>lasers</shake></color>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916290
+    m_Localized: "Harold: Talvez foi por ter ouvido aquela m\xFAsica..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916291
+    m_Localized: 'Harold: Acho que eu preciso de uma playlist nova.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916292
+    m_Localized: "Harold: T\xE1, <color={0}><shake>Harold</shake></color>,  bota
+      a cabe\xE7a pra funcionar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916293
+    m_Localized: 'Harold: Tem que ser <shake>alguma coisa</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916294
+    m_Localized: "Harold: [size]T\xE1 bom![/size] Chega de portas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916295
+    m_Localized: "Harold: Eu t\xF4 ansioso demais pra curtir qualquer coisa..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916296
+    m_Localized: 'Harold: <shake>Cuidado</shake>... <color={0}>Laser</color> passando.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916297
+    m_Localized: "Harold: Acho que eu t\xF4 sozinho..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916298
+    m_Localized: 'Harold: [size]<swing>Ai ai ai</swing>...[/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916299
+    m_Localized: "Harold: Eu j\xE1 destru\xED tanta coisa..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916300
+    m_Localized: "Harold: Ser\xE1 que eu quebrei coisa importante?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916301
+    m_Localized: 'Harold: E se o projeto atrasar por minha culpa?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916302
+    m_Localized: "Harold: [fade]Fffffu[/fade]. Minha carreira j\xE1 era."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916303
+    m_Localized: 'Harold: a'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916304
+    m_Localized: 'Harold: [size]<shake>Que seja</shake>![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916305
+    m_Localized: "Harold: Num tem ningu\xE9m aqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916306
+    m_Localized: "Harold: Eu bem que podia aproveitar... N\xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916307
+    m_Localized: 'Harold: [size]BOOM!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916308
+    m_Localized: 'Harold: ... Isso nem ajudou.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916309
+    m_Localized: 'Harold: ... Isso nem ajudou.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916310
+    m_Localized: 'Harold: [size]Auu[/size][rot]<wave>uuuuuuuu</wave>[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916311
+    m_Localized: 'Daenyra: [size]<wave>Carai</wave>![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916312
+    m_Localized: "Daenyra: Melhorzinho a\xED, <color={0}>Harold</color>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916313
+    m_Localized: 'Teddy: Essa foi pedrada, <wave>maifrend</wave>. Precisa de ajuda?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916314
+    m_Localized: "Harold: Ah, n\xE3o, n\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916315
+    m_Localized: "Harold: Eu acho que... <shake>\xE9\xE9\xE9</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916316
+    m_Localized: 'Harold: Eu acho que eu tomei Hyper Drinks demais.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916317
+    m_Localized: "Daenyra: Vamo evitar isso ent\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916318
+    m_Localized: "Daenyra: N\xE3o tem necessidade d-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916319
+    m_Localized: "Maximus: [size]Olha ele a\xED![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916320
+    m_Localized: "Maximus: <wave>Doid\xE3o de <color={0}>laser</color> e quebrando
+      a firma</wave>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916321
+    m_Localized: "Maximus: Ele \xE9 o <wave><color={0}>LASER</color> <color={1}>GUY</color></wave>!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916322
+    m_Localized: 'Maximus: <bounce>HAHAHA</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916323
+    m_Localized: 'Kurt: <wave><color={0}>LASER</color> <color={1}>GUY</color></wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916324
+    m_Localized: 'Kurt: <bounce>hahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916325
+    m_Localized: "CW01: Vem pra <bounce><rainb>[rot]dan\xE7a</bounce></rainb>[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916326
+    m_Localized: "CW02: [rot]Dan\xE7a[/rot] na [fade]fuma\xE7a[/fade]."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916327
+    m_Localized: "CW03: N\xE3o t<wiggle>eeeer</wiggle> vergonha de ser feliz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916328
+    m_Localized: "CW02: Isso \xE9 libertador!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916329
+    m_Localized: "CW03: Ningu\xE9m vai ver meu balan\xE7ar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916330
+    m_Localized: 'CW04: Dance pra espantar a tristeza!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916331
+    m_Localized: "CW05: Esse <bounce>passinho</bounce> \xE9 de verdade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916332
+    m_Localized: "CW08: Hoje \xE9 meu anivers\xE1rio..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916333
+    m_Localized: "CW06: Parab\xE9ns!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916334
+    m_Localized: "CW06: \xC9 meu anivers\xE1rio tamb\xE9m!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916335
+    m_Localized: "CW08: <bounce>Parab\xE9ns</bounce>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916336
+    m_Localized: "CW07: \xC9 meu anivers\xE1rio tamb\xE9m!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916337
+    m_Localized: "CW08: <bounce>Parab\xE9ns</bounce>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916338
+    m_Localized: "CW09: [fade]Mais fuma\xE7a![/fade]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916339
+    m_Localized: 'CW01: Vem comigo, <bounce><color={0}>Harold</color></bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916340
+    m_Localized: 'CW03: Quem tem molejo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916341
+    m_Localized: "CW01: Voc\xEA tem molejo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916342
+    m_Localized: "CW05: Essa m\xFAsica \xE9 fant\xE1stica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916343
+    m_Localized: 'CW07: [rot]ALOPRADO[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916344
+    m_Localized: 'CW08: Fora chefes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916345
+    m_Localized: 'CW11: [size]Tunts[/size], [size]tuntz[/size], [size]tu[/size] [size]tu[/size],
+      [size]tunts[/size].'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916346
+    m_Localized: 'CW01: Mexe a cadeira!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916347
+    m_Localized: "CW12: Essa m\xFAsica \xE9 fant\xE1stica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916348
+    m_Localized: 'CW13: Vamos <wiggle>requebrar</wiggle>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916349
+    m_Localized: 'CW14: [rot]ALOPRADO[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916350
+    m_Localized: 'CW17: Quem tem molejo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916351
+    m_Localized: "CW01: Voc\xEA tem molejo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916352
+    m_Localized: 'CW18: [size]Tunts[/size], [size]tuntz[/size], [size]tu[/size] [size]tu[/size],
+      [size]tunts[/size].'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916353
+    m_Localized: 'CW01: Mexe a cadeira!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916354
+    m_Localized: "CW19: Essa m\xFAsica \xE9 fant\xE1stica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916355
+    m_Localized: 'CW20: Vamos <wiggle>requebrar</wiggle>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916356
+    m_Localized: 'CW21: [rot]ALOPRADO[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916357
+    m_Localized: 'CW22: Fora chefes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916358
+    m_Localized: 'CW25: [size]segura o tchan[/size], [size]amarra o tchan[/size].'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916359
+    m_Localized: 'CW26: Quem tem molejo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916360
+    m_Localized: "CW01: Voc\xEA tem molejo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916361
+    m_Localized: 'CW25: [size]Tunts[/size], [size]tuntz[/size], [size]tu[/size] [size]tu[/size],
+      [size]tunts[/size].'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916362
+    m_Localized: 'CW01: Mexe a cadeira!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916363
+    m_Localized: "CW26: Essa m\xFAsica \xE9 fant\xE1stica."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916364
+    m_Localized: 'CW27: Vamos <wiggle>requebrar</wiggle>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916365
+    m_Localized: 'CW28: [rot]ALOPRADO[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916366
+    m_Localized: 'CW29: Fora chefes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916367
+    m_Localized: "CW01: N\xE3o sei dan\xE7ar assim."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916368
+    m_Localized: "CW02: \xC9 uma batalha de dan\xE7a!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916369
+    m_Localized: "CW03: Desliza pela multid\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324589916370
+    m_Localized: 'CW04: Um, dois, um, dois.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110464
+    m_Localized: 'CW05: Rebola, rebola!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048119152640
+    m_Localized: 'R01: Identifique-se, por favor.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901376
+    m_Localized: 'Daenyra: <color={0}>Daenyra</color>. Sovereign Entertainment.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901377
+    m_Localized: "R01: Bem-vinda \xE0 <incr>G</incr>ood <incr>G</incr>ames <incr>Inc</incr>orporated."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901378
+    m_Localized: "Daenyra: Chegamos, <color={0}>Harold</color>. Essa \xE9 a <color={1}>GG
+      inc</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901379
+    m_Localized: "Daenyra: T\xE1 pronto?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901380
+    m_Localized: 'Harold: Acho que sim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901381
+    m_Localized: "Daenyra: Mandei tudo que voc\xEA precisa pro seu email."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901382
+    m_Localized: "Daenyra: Eu vou pra minha reuni\xE3o, e voc\xEA..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901383
+    m_Localized: "Daenyra: Voc\xEA vai l\xE1 e bota pra <wave>fuder</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901384
+    m_Localized: 'Harold: Ai ai ai...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901385
+    m_Localized: 'Harold:  <color={0}>Genevieve</color>! Oi.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901386
+    m_Localized: 'Harold: <shake>hm</shake>, sou eu, o <color={0}>Laser</color> <color={1}>Guy</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901387
+    m_Localized: "GeNova: <bounce>Hahaha</bounce> ssim, t\xF4 lembrada..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901388
+    m_Localized: "GeNova: <color={0}>Harold</color>, n\xE9? Me chama de <color={1}>GeNova</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901389
+    m_Localized: "Harold: <color={0}>GeNova</color>, t\xE1 bom."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901390
+    m_Localized: 'Harold: A gente nunca trabalhou no mesmo projeto.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901391
+    m_Localized: "GeNova: Ainda n\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901392
+    m_Localized: "GeNova: Vamos trabalhar sse o projeto de hoje receber sssinal verde,
+      ent\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901393
+    m_Localized: 'GeNova: Torcendo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901394
+    m_Localized: "Harold: [fade]Sei n\xE3o[/fade]..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901395
+    m_Localized: 'Harold: Isso depende de mim apresentando um bom pitch...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901396
+    m_Localized: "Harold: E eu meio que sou p\xE9ssimo..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901397
+    m_Localized: "GeNova: \xC9, <wave>Haha</wave>, eu tamb\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901398
+    m_Localized: "GeNova: Mas c\xE1 estamosss."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901399
+    m_Localized: 'GeNova: Enfim, vamo nessssa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048156901400
+    m_Localized: "GeNova: Eless trancam a maioria das portass no hor\xE1rio comercial
+      por algum motivo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095680
+    m_Localized: "R01: Bem-vindo \xE0 <color={0}>GG inc</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095681
+    m_Localized: "R01: Seus colegas j\xE1 chegaram."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095682
+    m_Localized: 'R01: Siga-os para a sala Sovereign.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095683
+    m_Localized: "R02: Est\xE1 quase na hora da sua reuni\xE3o, senhor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095684
+    m_Localized: "R03: Todas as portas se fecham no hor\xE1rio comercial."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095685
+    m_Localized: 'GeNova: Ei! Por aqui.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095686
+    m_Localized: 'CW04: Mais um outro mundista.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095687
+    m_Localized: "CW05: Esse lugar \xE9 bem cosmopolita."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095688
+    m_Localized: "CW06: Caf\xE9... [fade]<wave>Ahhh</wave>[/fade]."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095689
+    m_Localized: "CW06: Voc\xEA n\xE3o consegue um caf\xE9 bom de verdade em nenhum
+      outro lugar desse sistema orbital."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095690
+    m_Localized: "CW06: Eu tenho tanto <wave>orgulho</wave> de ser um cidad\xE3o
+      de Capital Prime."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095691
+    m_Localized: "CW07: O mercado de jogos est\xE1 bombando!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095692
+    m_Localized: "CW07: Os outros parecem an\xF5es em compara\xE7\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095693
+    m_Localized: 'CW09: Desculpe pelo transtorno.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095694
+    m_Localized: 'CW10: Tanta coisa pra fazer...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095695
+    m_Localized: "CWS05: Deixa de ser espa\xE7oso!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095696
+    m_Localized: "CW11: Eu nem preciso ir l\xE1 fora."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095697
+    m_Localized: "CW11: Eu posso pisar na grama aqui mesmo no escrit\xF3rio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095698
+    m_Localized: "CW12: T\xE1 vendo aqueles pain\xE9is na parede?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095699
+    m_Localized: "CW12: Essa porta \xE9 muito complexa..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095700
+    m_Localized: "Maximus: A\xED est\xE3o os <wave>pombinhos</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095701
+    m_Localized: "Maximus: <color={0}>Laser</color> <color={1}>Guy</color> atirando
+      pra todo lado, hein? [rot]<wave>T\xF4 ligado</wave>[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095702
+    m_Localized: 'GeNova: Ugh...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095703
+    m_Localized: "GeNova: Menina, os heterosss n\xE3o entendem nada messmo hein?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095704
+    m_Localized: 'Maximus: <dangle>Uhh</dangle>... hm..?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095705
+    m_Localized: 'GeNova: Eu tenho namorada!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095706
+    m_Localized: 'Maximus: [size]AH[/size]! Eu-'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095707
+    m_Localized: "Maximus: Eu n\xE3o achei que..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095708
+    m_Localized: "Maximus: Voc\xEA n\xE3o parece que \xE9... <shake>Uh</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095709
+    m_Localized: "Maximus: Eu tenho amigos que s\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095710
+    m_Localized: 'Maximus: [size]Ih[/size]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095711
+    m_Localized: "Maximus: [size]<incr>A REUNI\xC3O</incr>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095712
+    m_Localized: 'Maximus: Hora do pitch!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095713
+    m_Localized: "Maximus: \xC9 bom voc\xEA estar pronto, <wave><color={0}>Laser</color>
+      <color={1}>Guy</color></wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095714
+    m_Localized: "GeNova: Que ot\xE1rio!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095715
+    m_Localized: 'Harold: <wave>AMIGA</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095716
+    m_Localized: 'Harold: A cara dele! <bounce>Haha</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095717
+    m_Localized: 'Harold: Valeu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095718
+    m_Localized: "GeNova: Sssempre \xE0s ordens, <wave>mana</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095719
+    m_Localized: 'Harold: <bounce>hihihi</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095720
+    m_Localized: 'GeNova: Mass enfim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095721
+    m_Localized: 'GeNova: Bora pro que interessssa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095722
+    m_Localized: "CW01: Nossa tecnologia clim\xE1tica \xE9 incr\xEDvel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095723
+    m_Localized: "CW01: At\xE9 a noite parece uma manh\xE3 agrad\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095724
+    m_Localized: 'CW00: Testar jogos novos requer hardware novo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095725
+    m_Localized: "CW00: Montar todo o equipamento \xE9 um saco."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095726
+    m_Localized: "CWS00: Comer saud\xE1vel \xE9 importante."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095727
+    m_Localized: "CWS00: A GG Inc. fornece refei\xE7\xF5es balanceadas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095728
+    m_Localized: "CW02: Minha equipe acabou de se reunir com o figur\xE3o do CEO."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095729
+    m_Localized: "CW03: <color={0}>Lance Rockwell</color>? O cara \xE9 uma lenda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095730
+    m_Localized: 'CW03: Minha equipe me mandou aqui pra negociar um adiamento.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095731
+    m_Localized: 'CW02: <incr>Vixe</incr>! Boa sorte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095732
+    m_Localized: "CWS01: Voc\xEA \xE9 o <color={0}>Harold</color>, certo? Por aqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095733
+    m_Localized: "Maximus: Deixei os slides prontos. Agora \xE9 s\xF3 ficar perto
+      do holograma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095734
+    m_Localized: "Maximus: \xD3 o [size]Cara[/size] vindo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095735
+    m_Localized: 'Lance: Sovereign Entertainment!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095736
+    m_Localized: "Lance: Voc\xEAs fizeram um \xF3timo jogo pra mim no \xFAltimo ciclo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095737
+    m_Localized: "Lance: \xD3timo produto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095738
+    m_Localized: "Maximus: \xD3tima grana tamb\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095739
+    m_Localized: 'Lance: <bounce>Bahahaha</bounce>! Falou bem!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095740
+    m_Localized: 'Lance: Que bando diversificado.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095741
+    m_Localized: "Lance: Ent\xE3o, o que voc\xEAs t\xEAm pra mim?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095742
+    m_Localized: 'Maximus: Hoje vamos fazer o pitch de uma sequel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095743
+    m_Localized: 'Maximus: Assume daqui, <color={0}>Laser</color> <color={1}>Guy</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095744
+    m_Localized: 'Harold: Ai ai ai...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095745
+    m_Localized: 'Lance: <color={0}>Laser</color> <color={1}>Guy</color>? <bounce>Bahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095746
+    m_Localized: "Maximus: \xC9 uma resenha! <wave>Haha</wave>, te conto no happy
+      hour"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095747
+    m_Localized: "Lance: T\xE1 bom, t\xE1 bom."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095748
+    m_Localized: "Lance: Vai l\xE1, <color={0}>Laser</color> <color={1}>Guy</color>,
+      me venda a sua sequel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095749
+    m_Localized: "Harold: certo... [fade]<shake>Uh</shake>[/fade]... [size]<color={0}>Bullets
+      Hit Hard</color>[/size] vendeu quase 3 bagilh\xF5es de c\xF3pias na gal\xE1xia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095750
+    m_Localized: 'Harold: Com [size]<color={0}>Bullets Hit Hard<incr>er</incr></color>[/size]
+      a gente vai expandir...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095751
+    m_Localized: "Harold: aquisi\xE7\xE3o, "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095752
+    m_Localized: "Harold: reten\xE7\xE3o, "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095753
+    m_Localized: "Harold: infinita... <wave>Monetiza\xE7\xE3o</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095754
+    m_Localized: 'Lance: <bounce>Excepcional</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095755
+    m_Localized: "Harold: N\xF3s s\xF3 precisamos de financiamento durante 1,5 ciclos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095756
+    m_Localized: 'Lance: Isso tudo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095757
+    m_Localized: "Lance: O \xFAltimo foi mais r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095758
+    m_Localized: "Harold: \xC9 porqu-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095759
+    m_Localized: "Maximus: D\xE1 pra fechar em 1 ciclo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095760
+    m_Localized: 'Lance: Conseguem fazer na metade? A tempo pras festas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095761
+    m_Localized: 'Maximus: [fade]Sem problema.[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095762
+    m_Localized: 'Harold: <shake>Ai ai ai</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095763
+    m_Localized: "Lance: Meu garoto, o neg\xF3cio est\xE1 [rot]fechado[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095764
+    m_Localized: "Harold: <shake>Aqui n\xE3o</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095765
+    m_Localized: 'Harold: <shake>Aqui n</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095766
+    m_Localized: 'Maximus: Anda logo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095767
+    m_Localized: 'Maximus: Sem vacilar, time.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095768
+    m_Localized: 'Harold: <shake>ok</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095769
+    m_Localized: "W01: [rot]Uau[/rot]! O Sr Rockwell \xE9 incr\xEDvel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095770
+    m_Localized: 'W02: Ele consegue te ouvir, sabia?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095771
+    m_Localized: 'W01: Tomara.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095772
+    m_Localized: 'Maximus: <bounce>Hahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095773
+    m_Localized: 'Lance: <bounce>Bahaha</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095774
+    m_Localized: 'Harold: <pend>heh</pend> <pend>heh</pend> <pend>heh</pend>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095775
+    m_Localized: 'GeNova: ...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095776
+    m_Localized: 'maximus: <bounce>UOU</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095777
+    m_Localized: "maximus: Olha ele a\xED!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095778
+    m_Localized: 'Lance: Ah, entendi! <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095779
+    m_Localized: 'CW03: Tinha que ser o <color={0}>Laser</color> <color={1}>Guy</color>
+      mesmo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095780
+    m_Localized: 'CWS01: Eu devia ter apostado que isso ia acontecer.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095781
+    m_Localized: 'CWS02: Eu tinha ouvido falar do <color={0}>Laser</color>, mas [rot]uau[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095782
+    m_Localized: 'CW00: Cai fora!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095783
+    m_Localized: "CW01: Isso \xE9 sabotagem!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095784
+    m_Localized: 'CWS00: Precisamos de mais torres.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095785
+    m_Localized: 'CW03: Precisamos de mais mapas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095786
+    m_Localized: 'CWS04: Tem que assinar um NDA pra estar aqui!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095787
+    m_Localized: 'CW06: Que absurdo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095788
+    m_Localized: "CWS02: Isso \xE9 informa\xE7\xE3o sens\xEDvel. Voc\xEA vai fazer
+      ela chorar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095789
+    m_Localized: 'CW04: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095790
+    m_Localized: 'CW04: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095791
+    m_Localized: 'CW02: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095792
+    m_Localized: 'CW02: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095793
+    m_Localized: 'CW05: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095794
+    m_Localized: 'CW05: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095795
+    m_Localized: "CWS00: Jogos em VR s\xE3o t\xE3o imersivos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095796
+    m_Localized: 'CW00: ...E os deuses choraram.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095797
+    m_Localized: "CW00: Pois n\xE3o haviam mais mundos a conquistar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095798
+    m_Localized: 'CW00: <wave>Os deuses choraram</wave>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095799
+    m_Localized: 'CWS01: Para de falar que os deuses choraram.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095800
+    m_Localized: 'Harold: Massa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095801
+    m_Localized: "Harold: <shake>N\xE3o</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095802
+    m_Localized: "CW02: Meu mundo n\xE3o tem [rot]limites[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095803
+    m_Localized: "CW04: Esses \xF3culos VR s\xE3o caros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095804
+    m_Localized: 'CW02: Eita!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095805
+    m_Localized: "CW03: Eu j\xE1 vi isso antes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095806
+    m_Localized: "CW02: Calma a\xED, cara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095807
+    m_Localized: 'CW03: Goosfraba...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095808
+    m_Localized: "CWS00: Isso n\xE3o \xE9 saud\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095809
+    m_Localized: "CW01: Eu sou r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095810
+    m_Localized: "CW01: Eu sou muito r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095811
+    m_Localized: 'CW00: Socorro!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095812
+    m_Localized: "CW00: T\xF4 preso aqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095813
+    m_Localized: 'CW00: Socorro!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095814
+    m_Localized: "CW00: Algu\xE9m abre a porta!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095815
+    m_Localized: 'CW00: Valeu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095816
+    m_Localized: "doorNPC: Ligou, mas..? S\xF3 um?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095817
+    m_Localized: 'doorNPC: <wave>Hmm</wave>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095818
+    m_Localized: 'Daenyra: Ei!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048161095819
+    m_Localized: "Daenyra: <wave>Parab\xE9ns</wave>, <color={0}>Jogador</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289984
+    m_Localized: "Daenyra: Voc\xEA chegou ao fim desse Vertical Slice. [size]Eba![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289985
+    m_Localized: "Daenyra: Daqui pra frente tudo \xE9 <incr>BEM WIP</incr>, mas voc\xEA
+      t\xE1 livre pra explorar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289986
+    m_Localized: 'Daenyra: Espero que a gente se veja de novo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289987
+    m_Localized: "P01: Voc\xEAs s\xE3o destrutivos demais!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289988
+    m_Localized: "P01: \xC9 por isso que voc\xEAs n\xE3o podem ter coisas legais."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289989
+    m_Localized: 'J01: Ah, <wiggle> caaaara</wiggle>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289990
+    m_Localized: "J02: Cara, o que voc\xEA t\xE1 fazendo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289991
+    m_Localized: "J01: A gente tinha acabado de limpar aquele sagu\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289992
+    m_Localized: "P02: Que ex\xF3tico!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289993
+    m_Localized: 'P03: Eu nunca vi <wave>isso</wave> antes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289994
+    m_Localized: 'P02: Outro mundistas nunca deixam de surpreender.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289995
+    m_Localized: "P03: Olha s\xF3!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289996
+    m_Localized: "R01: J\xE1 n\xE3o t\xE1 bom de <color={0}>laser</color> ?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289997
+    m_Localized: 'R02: Por favor, Sr. <color={0}>Harold</color>, pare imediatamente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289998
+    m_Localized: 'R02: Por favor, pare imediatamente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165289999
+    m_Localized: "R03: Ent\xE3o <wave>voc\xEA</wave> \xE9 o <color={0}>Laser</color>
+      <color={1}>Guy</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290000
+    m_Localized: "R03: Tem reclama\xE7\xF5es sobre voc\xEA."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290001
+    m_Localized: 'CW02: Quanto tempo eu vou ter que esperar?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290002
+    m_Localized: "CW02: Esse <color={0}>laser</color> provavelmente t\xE1 causando
+      atrasos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290003
+    m_Localized: 'P03: Que grosseria!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290004
+    m_Localized: 'CW01: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290005
+    m_Localized: 'P04: Sai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290006
+    m_Localized: "P04: Sai pra l\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290007
+    m_Localized: "P09: Voc\xEA j\xE1 tentou parar com isso?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290008
+    m_Localized: "P07: N\xE3o liga pra ele."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290009
+    m_Localized: 'P06: Belo jeito de estragar o clima...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290010
+    m_Localized: "P10: A varanda \xE9 pra c\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290011
+    m_Localized: "P10: Um dos pain\xE9is da porta ligou!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290012
+    m_Localized: 'Harold: <shake>Eeeeeei</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290013
+    m_Localized: "Harold: <shake>Algu\xE9m aqui</shake>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290014
+    m_Localized: 'Harold: Sabia que ia dar nisso...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290015
+    m_Localized: 'Harold: Eu sou o <color={0}>Laser</color> <color={1}>Guy</color>
+      mesmo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290016
+    m_Localized: "Harold: Acho que essa \xE9 minha vida agora."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290017
+    m_Localized: 'P01: <shake>Uh</shake>, senhor?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290018
+    m_Localized: "P02: Aqui n\xE3o \xE9 lugar pra brincar com <color={0}>lasers</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290019
+    m_Localized: 'Harold: <wiggle>Eu sei</wiggle>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290020
+    m_Localized: 'Harold: [fade]Ufa![/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290021
+    m_Localized: 'Harold: [fade]Ai ai ai.[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290022
+    m_Localized: 'P04: Suporte ao Cliente GG Inc.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290023
+    m_Localized: 'P04: Como podemos ajudar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290024
+    m_Localized: "P07: \xC9 s\xF3 seguir o script."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290025
+    m_Localized: "P08: N\xE3o tem <color={0}><shake>laser</shake></color> no script!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290026
+    m_Localized: 'P03: Minha mesa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290027
+    m_Localized: 'P05: Meu telefone!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290028
+    m_Localized: 'P09: Minhas coisas!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290029
+    m_Localized: 'P10: [size]BABACA![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290030
+    m_Localized: 'Harold: <wave>Desculpaaa</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290031
+    m_Localized: "P01: N\xE3o pode cadeira na grama!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290032
+    m_Localized: "CW01: ...Por qu\xEA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290033
+    m_Localized: "CW01: \xD3timo lugar pra uma cadeira."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290034
+    m_Localized: "P01: N\xE3o \xE9 permitido!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290035
+    m_Localized: "CWO01: [size]Tsc![/size] N\xE3o se pode tomar um drink em paz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290036
+    m_Localized: "CWO01: \xC9 duro ser dur\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290037
+    m_Localized: "CWO01: Eu n\xE3o mere\xE7o isso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290038
+    m_Localized: "CWO01: T\xE1 estragando minha hora de almo\xE7o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290039
+    m_Localized: 'CW02: <wave>Hmm<wave>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290040
+    m_Localized: "P05: Que cheiro \xE9 esse?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290041
+    m_Localized: "P05: Todo mundo tem que comer saud\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290042
+    m_Localized: "P05: Isso \xE9... Pizza?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290043
+    m_Localized: 'CWO02: <wave>Hihi</wave>, Ai para!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290044
+    m_Localized: 'CWO02: Faz cosquinha!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290045
+    m_Localized: "P08: Esse \xE9 meu lugar favorito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290046
+    m_Localized: 'P01: Eu vim aqui pra jogar e me divertir.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290047
+    m_Localized: "P03: Oh, <bounce>visitante</bounce>, fica com o seu <color={0}>laser</color>,
+      \xE9 s\xF3 n\xE3o estragar a divers\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290048
+    m_Localized: "P02: T\xF4 aqui pra relaxar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290049
+    m_Localized: "P03: Oh, <bounce>visitante</bounce>, voc\xEA parece precisar relaxar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290050
+    m_Localized: 'CW01: <shake>Senhor</shake>..? Assine aqui antes de entrar!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290051
+    m_Localized: 'P04: Meu setup <wave>gamer</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290052
+    m_Localized: "P05: [size]Droga![/size] Emula\xE7\xE3o \xE9 dif\xEDcil demais
+      mesmo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290053
+    m_Localized: "CWO01: [size]Ei![/size] Quer briga, \xE9!?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290054
+    m_Localized: 'CWO01: Vem tranquilo!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290055
+    m_Localized: 'CWO01: Eu te arranco esse <color={0}>laser</color> na porrada!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290056
+    m_Localized: 'CWO01: Tu vai apanhar!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290057
+    m_Localized: "P06: Ele s\xF3 t\xE1 chapado de cafe\xEDna."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290058
+    m_Localized: "P06: O cara nunca tomou caf\xE9 antes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290059
+    m_Localized: "P06: D\xEA um desconto pra ele."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290060
+    m_Localized: "CW02: QUEM T\xC1 A\xCD?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290061
+    m_Localized: 'CW02: Quem esbarrou em mim?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290062
+    m_Localized: 'CW03: Quem esbarrou em mim?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290063
+    m_Localized: "CW03: QUEM T\xC1 A\xCD?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290064
+    m_Localized: "P07: FA\xC7A SEU TRABALHO! Conserta meu videogame."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290065
+    m_Localized: "J01: Eu n\xE3o consigo consertar isso..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290066
+    m_Localized: "J01: O console t\xE1 brickado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290067
+    m_Localized: "P07: E DA\xCD?! Conserta!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290068
+    m_Localized: "P08: [size]<bounce>COM LICEN\xC7A</bounce>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290069
+    m_Localized: 'P09: Minhas cartas!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290070
+    m_Localized: 'Harold: Ai ai ai!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290071
+    m_Localized: 'Harold: Uau, belas cartas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290072
+    m_Localized: 'P09: ...Valeu?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290073
+    m_Localized: 'P12: [size]<bounce>EI</bounce>![/size] Eu tava ganhando!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290074
+    m_Localized: 'P11: [size]<bounce>HAH</bounce>![/size] Vai sonhando!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290075
+    m_Localized: "P10: ...Voc\xEAs mal terminaram o setup."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290076
+    m_Localized: 'P12: [size]<incr>FICA DE FORA DISSO</incr>!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290077
+    m_Localized: 'P01: Eu sou seu chefe, entendeu?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290078
+    m_Localized: 'P01: Tem que se reportar a mim primeiro.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290079
+    m_Localized: "P01: Tecnicamente, eu t\xF4 acima de qualquer outro mundista."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290080
+    m_Localized: 'P02: Francamente...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290081
+    m_Localized: 'P02: Sou qualificada demais pra esse trabalho'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290082
+    m_Localized: 'CWO02: Eu devia receber adicional de periculosidade por isso.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290083
+    m_Localized: "CWO02: Esses consoles s\xE3o perigosos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290084
+    m_Localized: "CWO02: Risco de explos\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290085
+    m_Localized: 'Maximus: [size]<color={0}>Harold</color>?[/size] Ainda nessa, <wave>hein</wave>!?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290086
+    m_Localized: "Maximus: Tem como n\xE3o fazer isso ser sobre voc\xEA dessa vez?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290087
+    m_Localized: "Maximus: [size]Aaa[/size]<wave>ham</wave>! Ei turma, olhem aqui
+      pro gr\xE1fico!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290088
+    m_Localized: "Maximus: Servidores s\xE3o <wave>maneiros</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290089
+    m_Localized: 'Maximus: Eles precisam de um sistema pra <wave>maneirar</wave>
+      o calor!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290090
+    m_Localized: 'Maximus: Entenderam? <wave>hahaha</wave>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290091
+    m_Localized: 'CWO03: Tome cuidado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290092
+    m_Localized: "Maximus: Sem interrup\xE7\xF5es, por favor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290093
+    m_Localized: 'CWO03: [size]Ih![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290094
+    m_Localized: "Maximus: Voc\xEAs dois! [size]<incr>PAREM</incr>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290095
+    m_Localized: "P06: [size]<shake>Ugh</shake>![/size] S\xF3 me mata."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290096
+    m_Localized: "P05: N\xE3o suporto esse tal de Max..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290097
+    m_Localized: 'P04: Que palestra <wave>chaaaata</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290098
+    m_Localized: "P04: [size]Ei![/size] \xC9 o <color={0}>Laser</color> <color={1}>Guy</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290099
+    m_Localized: 'P05: Eu prefiro tomar um laser do que ficar aqui...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290100
+    m_Localized: 'P06: Bebidinhas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290101
+    m_Localized: "CWO04: Droga, vou acabar processando algu\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290102
+    m_Localized: "CWO04: [size]<shake>Aaah</shake>!![/size] Eu vou processar voc\xEA!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290103
+    m_Localized: 'CWO04: [rot]EITA![/rot]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290104
+    m_Localized: "CWO04: [size]<shake>T\xE1 bom</shake>!![/size] Eu vou processar
+      a empresa!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290105
+    m_Localized: 'CWO05: [size]NEM FERRANDO![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290106
+    m_Localized: "CWO05: Voc\xEA sabe quanto tempo levou pra configurar tudo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290107
+    m_Localized: "CWO05: E voc\xEA estragou tudo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290108
+    m_Localized: 'Harold: <shake>Ai ai ai</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290109
+    m_Localized: 'doorNPC: Mais um!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290110
+    m_Localized: 'CWO05: Cuidado!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290111
+    m_Localized: 'CWO05: Que perigo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290112
+    m_Localized: 'CWO05: Nada de <color={0}>lasers</color> aqui!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290113
+    m_Localized: "J01: <wave>Voc\xEA</wave> de novo n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290114
+    m_Localized: 'J02: Ainda tamo limpando...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290115
+    m_Localized: 'J01: [fade]Aff...[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290116
+    m_Localized: "J02: N\xE3o consegue esperar um pouco, <bounce>n\xE9</bounce>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290117
+    m_Localized: 'P03: Aquele outro mundista voltou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290118
+    m_Localized: "P02: T\xE3o esquisito!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290119
+    m_Localized: "P02: T\xE3o divertido!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290120
+    m_Localized: "P02: T\xE3o interessante!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290121
+    m_Localized: "P03: Hmm...  Pra tr\xE1s, por favor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290122
+    m_Localized: "P02: Desculpa, voc\xEA \xE9 mais fofo do outro lado do vidro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290123
+    m_Localized: "P11: \xC9 ele!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290124
+    m_Localized: 'P12: O <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290125
+    m_Localized: "P11: Estamos numa pausa obrigat\xF3ria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290126
+    m_Localized: "P12: Isso \xE9 gra\xE7as a voc\xEA. Valeu!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290127
+    m_Localized: 'R01: <shake>Ei</shake>, cuidado!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290128
+    m_Localized: "R02: As esta\xE7\xF5es de trabalho est\xE3o uma <shake>bagun\xE7a</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290129
+    m_Localized: "R03: T\xE1 ficando lotado aqui..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290130
+    m_Localized: 'CW02: Quanto tempo eu vou ter que esperar?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290131
+    m_Localized: "P09: Seu problema \xE9 que voc\xEA tem a mente fraca."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290132
+    m_Localized: "P07: Eu t\xF4 come\xE7ando a ir com a sua cara, <wave>garoto</wave>
+      do <color={0}>laser</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290133
+    m_Localized: 'P06: Nem ligo mais pro <color={0}>laser</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290134
+    m_Localized: 'P10: Outro painel de porta ligou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290135
+    m_Localized: "P10: Vai l\xE1 ligar os outros!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290136
+    m_Localized: "P10: Voc\xEA consegue, <color={0}>Laser</color> <color={1}>Guy</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290137
+    m_Localized: "Harold: <wave>Ol\xE1</wave>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290138
+    m_Localized: 'Harold: ... Finalmente sozinho.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290139
+    m_Localized: 'Harold: Ai ai ai... <shake>Meio</shake> ciclo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290140
+    m_Localized: "Harold: Um projeto inteiro em s\xF3 <shake>meio</shake> ciclo..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290141
+    m_Localized: 'Harold: Vai ser hora extra toda hora...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290142
+    m_Localized: 'Harold: <shake>Eba</shake>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290143
+    m_Localized: 'P01: Uau! Eu gosto de <wave><color={0}>lasers</color></wave>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290144
+    m_Localized: "P03: Por que esse jogo \xE9 exclusivo pra VR?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290145
+    m_Localized: 'P04: Vamos vender tudo num bundle.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290146
+    m_Localized: 'P05: Precisamos impulsionar essas vendas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290147
+    m_Localized: "P07: N\xE3o pode pegar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290148
+    m_Localized: 'P08: Quebrou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290149
+    m_Localized: 'P07: Estamos ocupados aqui!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290150
+    m_Localized: "P08: Esse neg\xF3cio n\xE3o \xE9 barato."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290151
+    m_Localized: "P01: Refaz <wave>os c\xE1lculos</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290152
+    m_Localized: "P02: ...N\xE3o vai dar em nada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290153
+    m_Localized: "P01: D\xE1 um jeito de achar o or\xE7amento!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290154
+    m_Localized: 'P02: ... Dar um jeito?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290155
+    m_Localized: "P01: O que a gente pode fazer pra consertar o or\xE7amento?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290156
+    m_Localized: 'P02: Cortes, eu acho...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290157
+    m_Localized: "P02: D\xE1 o fora daqui com esse <color={0}>laser</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290158
+    m_Localized: "Harold: T\xF4 <shake>tentando</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290159
+    m_Localized: 'P02: Vamos demitir bagunceiros que nem <color={0}>esse cara</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290160
+    m_Localized: 'Harold: <shake>Naaam</shake>... Ai, ai ai.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290161
+    m_Localized: "P03: Se eu ganhasse um centavo pra cada jogo que estoura o or\xE7amento..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290162
+    m_Localized: 'P01: <shake>Hmm</shake>... Tem hora marcada, <wave>senhor</wave>?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290163
+    m_Localized: 'P01: Precisa de hora marcada pra se reunir com a diretoria.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290164
+    m_Localized: "P01: <shake>Senhor</shake>..? T\xE1 perdido?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290165
+    m_Localized: 'Harold: <shake>Sim</shake>, <shake>mais ou menos</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290166
+    m_Localized: "CW01: Temos que esperar at\xE9 sermos chamados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290167
+    m_Localized: 'CW01: ...Ou pelo menos era o que eu achava.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290168
+    m_Localized: "P02: Eu peguei o pior escrit\xF3rio..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290169
+    m_Localized: "P02: Meu escrit\xF3rio \xE9 basicamente um corredor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290170
+    m_Localized: "P02: ...Eu n\xE3o esperava por <color={0}>lasers</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290171
+    m_Localized: 'CW02: Eu tava usando isso!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290172
+    m_Localized: 'CW02: Eu trabalho com esse treco!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290173
+    m_Localized: "Lance: Hah! \xC9 o <color={0}>Laser</color> <color={1}>Guy</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290174
+    m_Localized: 'Daenyra: <color={0}>Harold</color>?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290175
+    m_Localized: "Lance: Fez uma senhora apresenta\xE7\xE3o pra gente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290176
+    m_Localized: "Lance: Mas ele n\xE3o tem um bot\xE3o de desligar?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290177
+    m_Localized: 'Daenyra: <color={0}>Harold</color>?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290178
+    m_Localized: "Harold: Ah, <shake>hmmm</shake>... Com licen\xE7a!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290179
+    m_Localized: 'Harold: <shake>Oi, Daeny</shake>. Sr <color={0}>Rockwell</color>.
+      <shake>Senhor</shake>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290180
+    m_Localized: "Harold: <shake>Hmmm</shake>, At\xE9 mais!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290181
+    m_Localized: 'Lance: [size]CARACA![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290182
+    m_Localized: 'Lance: [size]UAU![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290183
+    m_Localized: "Lance: [size]QU\xCA?[/size] Meus cora\xE7\xF5es!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290184
+    m_Localized: 'Lance: [size]MINHA NOSSA![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290185
+    m_Localized: 'Lance: [size]MEU!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290186
+    m_Localized: 'Lance: [size]TAQUIPARIU![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290187
+    m_Localized: 'Daenyra: <wave>hehehe</wave>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290188
+    m_Localized: "Lance: [size]MISERIC\xD3RDIA![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290189
+    m_Localized: "Lance: [size]DANA\xC7\xC3O![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290190
+    m_Localized: "Lance: [size]EITA LEL\xCA![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290191
+    m_Localized: 'Lance: [size]AFFE![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290192
+    m_Localized: "Lance: [size]MAM\xC3E![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290193
+    m_Localized: 'Lance: [size]AI![/size] Meus ouvidos!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290194
+    m_Localized: 'Lance: [size]CREDO![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290195
+    m_Localized: 'Lance: [size]GAAAAH![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290196
+    m_Localized: 'Lance: [size]CRUZES![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290197
+    m_Localized: "P05: Eu n\xE3o quebrei."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290198
+    m_Localized: "P06: T\xE1 vendo? Uma hora um outro mundista aparece pra pegar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290199
+    m_Localized: "P05: J\xE1 tava quebrado quando eu cheguei."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290200
+    m_Localized: "P07: Voc\xEA t\xE1 atrasado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290201
+    m_Localized: 'P07: <wiggle>Oh</wiggle>, te confundi com outra pessoa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290202
+    m_Localized: 'P07: Explique seu atraso'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290203
+    m_Localized: "P07: <wiggle>Oh</wiggle>, achei que voc\xEA fosse outra pessoa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290204
+    m_Localized: 'P08: Eu sempre me confundo com essas portas...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290205
+    m_Localized: "P08: Parece que voc\xEA j\xE1 pegou o jeito das portas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290206
+    m_Localized: "P08: Uau, voc\xEA j\xE1 sacou como funciona."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048165290207
+    m_Localized: 'doorNPC: <wave>Ei</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484288
+    m_Localized: 'doorNPC: Falta um!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484289
+    m_Localized: 'P02: <wave><color={0}>Laser</color> <color={1}>Guy</color></wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484290
+    m_Localized: 'Teddy: Ah, dale, <wave>Maifreeend</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484291
+    m_Localized: 'Teddy: Por um instante achei que fosse um daqueles Primeanos engomadinhos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484292
+    m_Localized: "Teddy: Mas voc\xEA \xE9 <wave>suave</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484293
+    m_Localized: "Harold: <shake>Suave</shake>? Eu t\xF4 longe de estar <shake>suave</shake>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484294
+    m_Localized: "Teddy: Ah, <wave>pode crer</wave>. Tem <color={0}>isso</color>
+      a\xED, mas c\xEA continua sendo um <color={1}>Cara</color> <wave>Suave</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484295
+    m_Localized: 'Harold: Ouviu falar do prazo do <shake>novo projeto</shake>?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484296
+    m_Localized: 'Harold: A gente provavelmente vai fazer <wave>crunch</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484297
+    m_Localized: "Teddy: Tipo... \xC9, n\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484298
+    m_Localized: "Teddy: \xC9 assim que \xE9. <wave>T\xE1 ligado</wave>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484299
+    m_Localized: 'Teddy: Eu trabalho em outros projetos aqui na GG.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484300
+    m_Localized: "Teddy: J\xE1 t\xF4 acostumado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484301
+    m_Localized: 'CWO01: Pra onde ele foi?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484302
+    m_Localized: "CWO01: Voc\xEA viu o cara do som?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484303
+    m_Localized: "CW01: A gente j\xE1 n\xE3o tem efeito sonoro o bastante?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484304
+    m_Localized: "CW02: Cada personagem tem que ser \xFAnico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484305
+    m_Localized: 'CW03: Estamos atrasados com o cronograma!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484306
+    m_Localized: "CW01: N\xE3o interrompe."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484307
+    m_Localized: 'CW01: Tamo no meio de um torneio.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484308
+    m_Localized: "P01: Cuidado, eles t\xE3o treinando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484309
+    m_Localized: "P01: N\xE3o fica no caminho deles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484310
+    m_Localized: "CW02: A vit\xF3ria \xE9 minha!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484311
+    m_Localized: 'CWO01: Fui eliminado no primeiro round.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484312
+    m_Localized: 'CW03: Vou ser o ganhador!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484313
+    m_Localized: 'CW04: Quero ser o maior de todos!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484314
+    m_Localized: "CW05: Eu sou um campe\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484315
+    m_Localized: "P02: N\xE3o! Ainda n\xE3o \xE9 hora de revelar nossa vers\xE3o
+      em VR!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484316
+    m_Localized: "CW02: Ele t\xE1 aqui de novo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484317
+    m_Localized: "CW02: Voc\xEA tinha mesmo que fazer isso?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484318
+    m_Localized: 'CW03: Vai quebrar outra coisa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484319
+    m_Localized: 'CW01: Preciso de uma pausa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484320
+    m_Localized: "doorNPC: T\xE1 aberto!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484321
+    m_Localized: "P01: \xC9 o <color={0}>Laser</color> <color={1}>Guy</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484322
+    m_Localized: 'P01: Hora da festa, <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484323
+    m_Localized: "P01: L\xE1 est\xE1 ele, o <color={0}>Cara</color> do momento!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484324
+    m_Localized: "J01: Isso j\xE1 saiu do controle."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484325
+    m_Localized: "J01: Esse dia n\xE3o vai acabar n\xE3o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484326
+    m_Localized: 'J01: Por que eu ainda me dou ao trabalho de limpar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484327
+    m_Localized: "P06: As tend\xEAncias indicam que a <wave>festa t\xE1 bombando</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484328
+    m_Localized: 'P07: <color={0}>Laser</color> <color={1}>Guy</color>! Vem sextar
+      com a gente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484329
+    m_Localized: 'P08: <color={0}>Laser</color> pra sempre!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484330
+    m_Localized: 'P05: Luz na passarela!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484331
+    m_Localized: "P04: L\xE1 vem elas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484332
+    m_Localized: "P03: Esse simulador de festa em VR \xE9 incr\xEDvel!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484333
+    m_Localized: "P03: Festa em VR \xE9 <wave>muito foda</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484334
+    m_Localized: 'J02: Foda-se esse trabalho!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484335
+    m_Localized: 'J03: Queima tudo!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484336
+    m_Localized: 'J04: BOTA FOGO!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484337
+    m_Localized: 'CWO01: <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484338
+    m_Localized: "CWO01: Voc\xEA transformou esse lugar num caos!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484339
+    m_Localized: "P02: A porta t\xE1 aberta, mas pra que sair?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484340
+    m_Localized: "P02: Fica a\xED e curte a festa!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484341
+    m_Localized: 'R01: Hee hee!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484342
+    m_Localized: 'R01: Shamon!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484343
+    m_Localized: 'R01: Shamonee!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484344
+    m_Localized: 'R01: Woooo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484345
+    m_Localized: 'R01: Awww!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484346
+    m_Localized: 'R01: Doo, doo Ye-<wave>Yeah</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484347
+    m_Localized: 'R01: Baraba! Ah! Woo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484348
+    m_Localized: 'R01: Oooh!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484349
+    m_Localized: 'R01: Woo hoo hoo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484350
+    m_Localized: 'Harold: [size]Au[/size][rot]<wave>uuuuuuuuu</wave>[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484351
+    m_Localized: "GeNova: Ei, <color={0}>Harold</color>, t\xE1 se ssentindo melhor?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484352
+    m_Localized: 'Harold: Ah, <color={0}>GeNny</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484353
+    m_Localized: 'Harold: Sim, um pouquinho...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484354
+    m_Localized: "GeNova: ... Qual \xE9 a ssensa\xE7\xE3o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484355
+    m_Localized: "Harold: P\xE9ssimo... Como se eu n\xE3o tivesse controle..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484356
+    m_Localized: "Harold: Tipo... Tudo que eu fa\xE7o s\xF3 pode ser ruim ou menos
+      pior..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484357
+    m_Localized: "Harold: Ai que \xF3dio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484358
+    m_Localized: 'Teddy: Eita! <wave>Maifreeeends</wave>! Tudo certinho?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484359
+    m_Localized: "Teddy: T\xE1 parecendo melhor, <color={0}>Cara</color> Suave."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484360
+    m_Localized: "Harold: Pior que... T\xF4 mesmo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484361
+    m_Localized: 'Harold: Eu ia falar agora que...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484362
+    m_Localized: 'Harold: [size]De hoje em diante eu nunca mais tomo Hyper Drinks
+      na vida![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484363
+    m_Localized: 'Harold: Chega de <color={0}>crise de laser</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484364
+    m_Localized: "Teddy: <wave>A\xED sim</wave>!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 77187048169484365
+    m_Localized: "GeNova: <wave>A\xED sssim</wave>!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110465
+    m_Localized: 'R01: Identifique-se, por favor.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110466
+    m_Localized: 'Daenyra: <color={0}>Daenyra</color>. Sovereign Entertainment.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110467
+    m_Localized: "R01: Bem-vinda \xE0 <incr>G</incr>ood <incr>G</incr>ames <incr>Inc</incr>orporated."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110468
+    m_Localized: "Daenyra: Chegamos, <color={0}>Harold</color>. Essa \xE9 a <color={1}>GG
+      inc</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110469
+    m_Localized: "Daenyra: T\xE1 ronto?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110470
+    m_Localized: 'Harold: Acho que sim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110471
+    m_Localized: "Daenyra: Mandei tudo que voc\xEA precisa pro seu email."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110472
+    m_Localized: "Daenyra: Eu vou pra minha reuni\xE3o, e voc\xEA..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110473
+    m_Localized: "Daenyra: Voc\xEA vai l\xE1 e bota pra <wave>fuder</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110474
+    m_Localized: 'Harold: Ai ai ai...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110475
+    m_Localized: 'Harold: Ei, <color={0}>Genevieve</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110476
+    m_Localized: 'Harold: <shake>hm</shake>, sou eu, o <color={0}>Laser</color> <color={1}>Guy</color>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110477
+    m_Localized: "GeNova: <bounce>Hahaha</bounce> sssim, t\xF4 lembrada..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110478
+    m_Localized: "GeNova: <color={0}>Harold</color>, n\xE9? Me chama de <color={1}>GeNova</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110479
+    m_Localized: "Harold: <color={0}>GeNova</color>, t\xE1 bom."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110480
+    m_Localized: 'Harold: A gente nunca trabalhou no mesmo projeto.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110481
+    m_Localized: "GeNova: Ainda n\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110482
+    m_Localized: "GeNova: Vamoss trabalhar sse o projeto de hoje receber ssinal verde,
+      ent\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110483
+    m_Localized: 'GeNova: Torcendo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110484
+    m_Localized: "Harold: [fade]Sei n\xE3o[/fade]..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110485
+    m_Localized: 'Harold: Isso depende de mim apresentando um bom pitch...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110486
+    m_Localized: "Harold: E eu meio que sou p\xE9ssimo..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110487
+    m_Localized: "GeNova: \xC9, <wave>Haha</wave>, eu tamb\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110488
+    m_Localized: "GeNova: Mas c\xE1 estamosss"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110489
+    m_Localized: 'GeNova: Enfim, vamo nessssa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110490
+    m_Localized: "GeNova: Eles trancam a maioria das portasss no hor\xE1rio comercial
+      por algum motivo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110491
+    m_Localized: "R01: Bem-vindo \xE0 <color={0}>GG inc</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110492
+    m_Localized: "R01: Siga reto e depois vire \xE0 esquerda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110493
+    m_Localized: "R01: Voc\xEA vai encontrar a sala Sovereign."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110494
+    m_Localized: "R02: Est\xE1 quase na hora da sua reuni\xE3o, senhor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110495
+    m_Localized: "R03: Todas as portas se fecham no hor\xE1rio comercial."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110496
+    m_Localized: 'GeNova: Ei! Por aqui.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110497
+    m_Localized: 'CW04: Mais um outro mundista.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110498
+    m_Localized: "CW05: Esse lugar \xE9 bem cosmopolita."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110499
+    m_Localized: "CW06: Caf\xE9... [fade]<wave>Ahhh</wave>[/fade]."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110500
+    m_Localized: "CW06: Voc\xEA n\xE3o consegue um caf\xE9 bom de verdade em nenhum
+      outro lugar desse sistema orbital."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110501
+    m_Localized: "CW06: Eu tenho tanto <wave>orgulho</wave> de ser um cidad\xE3o
+      de Capital Prime."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110502
+    m_Localized: "CW07: O mercado de jogos est\xE1 bombando!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110503
+    m_Localized: "CW07: Os outros parecem an\xF5es em compara\xE7\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110504
+    m_Localized: 'CW09: Desculpe pelo transtorno.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110505
+    m_Localized: 'CW10: Tanta coisa pra fazer...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110506
+    m_Localized: "CWS05: Deixa de ser espa\xE7oso!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110507
+    m_Localized: "CW11: Eu nem preciso ir l\xE1 fora."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110508
+    m_Localized: "CW11: Eu posso pisar na grama aqui mesmo no escrit\xF3rio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110509
+    m_Localized: "CW12: T\xE1 vendo aqueles pain\xE9is na parede?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110510
+    m_Localized: "CW12: Essa porta \xE9 muito complexa..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110511
+    m_Localized: "Maximus: A\xED est\xE3o os <wave>pombinhos</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110512
+    m_Localized: "Maximus: <color={0}>Laser</color> <color={1}>Guy</color> atirando
+      pra todo lado, hein? [rot]<wave>T\xF4 ligado</wave>[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110513
+    m_Localized: 'GeNova: Ugh...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110514
+    m_Localized: "GeNova: Os h\xE9teros ss\xE3o muito ssem no\xE7\xE3o, n\xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110515
+    m_Localized: 'Maximus: <dangle>Uhh</dangle>... hm..?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110516
+    m_Localized: 'GeNova: Eu tenho namorada!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110517
+    m_Localized: 'Maximus: [size]AH[/size]! Eu-'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110518
+    m_Localized: "Maximus: Eu n\xE3o achei que..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110519
+    m_Localized: "Maximus: Voc\xEA n\xE3o parece que \xE9... <shake>Uh</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110520
+    m_Localized: "Maximus: Eu tenho amigos que s\xE3o..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110521
+    m_Localized: 'Maximus: [size]Ih[/size]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110522
+    m_Localized: "Maximus: [size]<incr>A REUNI\xC3O</incr>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110523
+    m_Localized: 'Maximus: Hora do pitch!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110524
+    m_Localized: "Maximus: \xC9 bom voc\xEA estar pronto, <wave><color={0}>Laser</color>
+      <color={1}>Guy</color></wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110525
+    m_Localized: "GeNova: Que ot\xE1rio!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110526
+    m_Localized: 'Harold: <wave>AMIGA</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110527
+    m_Localized: 'Harold: A cara dele! <bounce>Haha</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110528
+    m_Localized: 'Harold: Valeu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110529
+    m_Localized: "GeNova: Ssempre \xE0s ordens, <wave>amiga</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110530
+    m_Localized: 'Harold: <bounce>hihihi</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110531
+    m_Localized: 'GeNova: Masss enfim...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110532
+    m_Localized: 'GeNova: Bora pro que interessssa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110533
+    m_Localized: "CW01: Nossa tecnologia clim\xE1tica \xE9 incr\xEDvel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110534
+    m_Localized: "CW01: At\xE9 a noite parece uma manh\xE3 agrad\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110535
+    m_Localized: 'CW00: Testar jogos novos requer hardware novo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110536
+    m_Localized: "CW00: Montar todo o equipamento \xE9 um saco."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110537
+    m_Localized: "CWS00: Comer saud\xE1vel \xE9 importante."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110538
+    m_Localized: "CWS00: A GG Inc. fornece refei\xE7\xF5es balanceadas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110539
+    m_Localized: "CW02: Minha equipe acabou de se reunir com o figur\xE3o do CEO."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110540
+    m_Localized: "CW03: <color={0}>Lance Rockwell</color>? O cara \xE9 uma lenda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110541
+    m_Localized: 'CW03: Minha equipe me mandou aqui pra negociar um adiamento.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110542
+    m_Localized: 'CW02: <incr>Vixe</incr>! Boa sorte.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110543
+    m_Localized: "CWS01: Voc\xEA \xE9 o <color={0}>Harold</color>, certo? Por aqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110544
+    m_Localized: "Maximus: Deixei os slides prontos. Agora \xE9 s\xF3 ficar perto
+      do holograma."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110545
+    m_Localized: "Maximus: \xD3 o [size]Cara[/size] vindo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110546
+    m_Localized: 'Lance: Sovereign Entertainment!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110547
+    m_Localized: "Lance: Voc\xEAs fizeram um \xF3timo jogo pra mim no \xFAltimo ciclo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110548
+    m_Localized: "Lance: \xD3timo produto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110549
+    m_Localized: "Maximus: \xD3tima grana tamb\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110550
+    m_Localized: 'Lance: <bounce>Bahahaha</bounce>! Falou bem!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110551
+    m_Localized: 'Lance: Que bando diversificado.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110552
+    m_Localized: "Lance: Ent\xE3o, o que voc\xEAs t\xEAm pra mim?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110553
+    m_Localized: 'Maximus: Hoje vamos fazer o pitch de uma sequel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110554
+    m_Localized: 'Maximus: Assume daqui, <color={0}>Laser</color> <color={1}>Guy</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110555
+    m_Localized: 'Harold: Ai ai ai...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110556
+    m_Localized: 'Lance: <color={0}>Laser</color> <color={1}>Guy</color>? <bounce>Bahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110557
+    m_Localized: "Maximus: \xC9 uma resenha! <wave>Haha</wave>, te conto no happy
+      hour"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110558
+    m_Localized: "Lance: T\xE1 bom, t\xE1 bom."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110559
+    m_Localized: "Lance: Vai l\xE1, <color={0}>Laser</color> <color={1}>Guy</color>,
+      me venda a sua sequel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110560
+    m_Localized: "Harold: certo... [fade]<shake>Uh</shake>[/fade]... [size]<color={0}>Bullets
+      Hit Hard</color>[/size] vendeu quase 3 bagilh\xF5es de c\xF3pias na gal\xE1xia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110561
+    m_Localized: 'Harold: Com [size]<color={0}>Bullets Hit Hard<incr>er</incr></color>[/size]
+      a gente vai expandir...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110562
+    m_Localized: "Harold: aquisi\xE7\xE3o, "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110563
+    m_Localized: "Harold: reten\xE7\xE3o, "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110564
+    m_Localized: "Harold: infinita... <wave>Monetiza\xE7\xE3o</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110565
+    m_Localized: 'Lance: <bounce>Excepcional</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110566
+    m_Localized: "Harold: N\xF3s s\xF3 precisamos de financiamento durante 1,5 ciclos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110567
+    m_Localized: 'Lance: Isso tudo?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110568
+    m_Localized: "Lance: O \xFAltimo foi mais r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110569
+    m_Localized: "Harold: \xC9 porqu-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110570
+    m_Localized: "Maximus: D\xE1 pra fechar em 1 ciclo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110571
+    m_Localized: 'Lance: Conseguem fazer na metade? A tempo pras festas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110572
+    m_Localized: 'Maximus: [fade]Sem problema.[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110573
+    m_Localized: 'Harold: <shake>Ai ai ai</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110574
+    m_Localized: "Lance: Meu garoto, O neg\xF3cio est\xE1  [rot]fechado[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110575
+    m_Localized: "Harold: <shake>Aqui n\xE3o</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110576
+    m_Localized: 'Harold: <shake>Aqui n</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110577
+    m_Localized: 'Maximus: Anda logo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110578
+    m_Localized: 'Maximus: Sem vacilar, time.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110579
+    m_Localized: 'Harold: <shake>ok</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110580
+    m_Localized: "W01: [rot]Uau[/rot]! O Sr Rockwell \xE9 incr\xEDvel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110581
+    m_Localized: 'W02: Ele consegue te ouvir, sabia?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110582
+    m_Localized: 'W01: Tomara.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110583
+    m_Localized: 'Maximus: <bounce>Hahaha</bounce>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110584
+    m_Localized: 'Lance: <bounce>Bahaha</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110585
+    m_Localized: 'Harold: <pend>heh</pend> <pend>heh</pend> <pend>heh</pend>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110586
+    m_Localized: 'GeNova: ...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110587
+    m_Localized: 'maximus: <bounce>UOU</bounce>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110588
+    m_Localized: "maximus: Olha ele a\xED!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110589
+    m_Localized: 'Lance: Ah, entendi! <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110590
+    m_Localized: 'CW03: Tinha que ser o <color={0}>Laser</color> <color={1}>Guy</color>
+      mesmo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110591
+    m_Localized: 'CWS01: Eu devia ter apostado que isso ia acontecer.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110592
+    m_Localized: 'CWS02: Eu tinha ouvido falar do <color={0}>Laser</color>, mas [rot]uau[/rot]!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110593
+    m_Localized: 'CW00: Cai fora!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110594
+    m_Localized: "CW01: Isso \xE9 sabotagem!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110595
+    m_Localized: 'CWS00: Precisamos de mais torres.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110596
+    m_Localized: 'CW03: Precisamos de mais mapas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110597
+    m_Localized: 'CWS04: Tinha que assinar um NDA pra estar aqui!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110598
+    m_Localized: 'CW06: Mas que absurdo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110599
+    m_Localized: "CWS02: Isso \xE9 informa\xE7\xE3o sens\xEDvel. Voc\xEA vai fazer
+      ela chorar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110600
+    m_Localized: 'CW04: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110601
+    m_Localized: 'CW04: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110602
+    m_Localized: 'CW02: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110603
+    m_Localized: 'CW02: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110604
+    m_Localized: 'CW05: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110605
+    m_Localized: 'CW05: Corta essa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110606
+    m_Localized: "CWS00: Jogos em VR s\xE3o t\xE3o imersivos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110607
+    m_Localized: 'CW00: ...E os deuses choraram.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110608
+    m_Localized: "CW00: Pois n\xE3o haviam mais mundos a conquistar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110609
+    m_Localized: 'CW00: <wave>Os deuses choraram</wave>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110610
+    m_Localized: 'CWS01: Para de falar que os deuses choraram.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110611
+    m_Localized: 'Harold: Massa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110612
+    m_Localized: "Harold: <shake>N\xE3o</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110613
+    m_Localized: "CW02: Meu mundo n\xE3o tem [rot]limites[/rot]!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110614
+    m_Localized: "CW04: Esses \xF3culos VR s\xE3o caros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110615
+    m_Localized: 'CW02: Eita!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110616
+    m_Localized: "CW03: Eu j\xE1 vi isso antes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110617
+    m_Localized: "CW02: Calma a\xED, cara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110618
+    m_Localized: 'CW03: Goosfraba...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110619
+    m_Localized: "CWS00: Isso n\xE3o \xE9 saud\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110620
+    m_Localized: "CW01: Eu sou r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110621
+    m_Localized: "CW01: Eu sou muito r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110622
+    m_Localized: 'CW00: Socorro!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110623
+    m_Localized: "CW00: T\xF4 preso aqui."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110624
+    m_Localized: 'CW00: Socorro!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110625
+    m_Localized: "CW00: Algu\xE9m abre a porta!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110626
+    m_Localized: 'CW00: Valeu!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110627
+    m_Localized: "doorNPC: Ligou, mas..? S\xF3 um?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110628
+    m_Localized: 'doorNPC: <wave>Hmm</wave>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110629
+    m_Localized: 'Daenyra: Ei!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110630
+    m_Localized: "Daenyra: <wave>Parab\xE9ns</wave>, <color={0}>Jogador</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110631
+    m_Localized: "Daenyra: Voc\xEA chegou ao fim desse Vertical Slice. [size]Eba![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110632
+    m_Localized: "Daenyra: Daqui pra frente tudo \xE9 <incr>BEM WIP</incr>, mas voc\xEA
+      t\xE1 livre pra explorar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110633
+    m_Localized: 'Daenyra: Espero que a gente se veja de novo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110634
+    m_Localized: "P01: Voc\xEAs s\xE3o destrutivos demais!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110635
+    m_Localized: "P01: \xC9 por isso que voc\xEAs n\xE3o podem ter coisas legais."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110636
+    m_Localized: 'J01: Ah, <wiggle> caaaara</wiggle>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110637
+    m_Localized: "J02: Cara, o que voc\xEA t\xE1 fazendo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110638
+    m_Localized: "J01: A gente tinha acabado de limpar aquele sagu\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110639
+    m_Localized: "P02: Que ex\xF3tico!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110640
+    m_Localized: 'P03: Eu nunca vi <wave>isso</wave> antes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110641
+    m_Localized: 'P02: Outro mundistas nunca deixam de surpreender.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110642
+    m_Localized: "P03: Olha s\xF3!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110643
+    m_Localized: "R01: J\xE1 chega de <color={0}>laser</color>, n\xE9?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110644
+    m_Localized: 'R02: Por favor, Sr. <color={0}>Harold</color>, pare imediatamente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110645
+    m_Localized: 'R02: Por favor, pare imediatamente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110646
+    m_Localized: "R03: Ent\xE3o <wave>voc\xEA</wave> \xE9 o <color={0}>Laser</color>
+      <color={1}>Guy</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110647
+    m_Localized: "R03: Tem reclama\xE7\xF5es sobre voc\xEA."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110648
+    m_Localized: 'CW02: Quanto tempo eu vou ter que esperar?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110649
+    m_Localized: "CW02: Esse <color={0}>laser</color> provavelmente t\xE1 causando
+      atrasos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110650
+    m_Localized: 'P03: Que grosseria!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110651
+    m_Localized: 'CW01: Ai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110652
+    m_Localized: 'P04: Sai!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110653
+    m_Localized: "P04: Sai pra l\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110654
+    m_Localized: "P09: Voc\xEA j\xE1 tentou parar com isso?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110655
+    m_Localized: "P07: N\xE3o liga pra ele."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110656
+    m_Localized: 'P06: Belo jeito de estragar o clima...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110657
+    m_Localized: "P10: A varanda \xE9 pra c\xE1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110658
+    m_Localized: "P10: Um dos pain\xE9is da porta ligou!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110659
+    m_Localized: 'Harold: <shake>Eeeeeei</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110660
+    m_Localized: "Harold: <shake>Algu\xE9m aqui</shake>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110661
+    m_Localized: 'Harold: Sabia que ia dar nisso...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110662
+    m_Localized: 'Harold: Eu sou o <color={0}>Laser</color> <color={1}>Guy</color>
+      mesmo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110663
+    m_Localized: "Harold: Acho que essa \xE9 minha vida agora."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110664
+    m_Localized: 'P01: <shake>Uh</shake>, senhor?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110665
+    m_Localized: "P02: Aqui n\xE3o \xE9 lugar pra brincar com <color={0}>lasers</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110666
+    m_Localized: 'Harold: <wiggle>Eu sei</wiggle>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110667
+    m_Localized: 'Harold: [fade]Ufa![/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110668
+    m_Localized: 'Harold: [fade]Ai ai ai.[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110669
+    m_Localized: 'P04: Suporte ao Cliente GG Inc.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110670
+    m_Localized: 'P04: Como podemos ajudar?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110671
+    m_Localized: "P07: \xC9 s\xF3 seguir o script."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110672
+    m_Localized: "P08: N\xE3o tem <color={0}><shake>laser</shake></color> no script!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110673
+    m_Localized: 'P03: Minha mesa!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110674
+    m_Localized: 'P05: Meu telefone!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110675
+    m_Localized: 'P09: Minhas coisas!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110676
+    m_Localized: 'P10: [size]BABACA![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110677
+    m_Localized: 'Harold: <wave>Desculpaaa</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110678
+    m_Localized: "P01: N\xE3o pode cadeira na grama!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110679
+    m_Localized: "CW01: ...Por qu\xEA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110680
+    m_Localized: "CW01: \xD3timo lugar pra uma cadeira."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110681
+    m_Localized: "P01: N\xE3o \xE9 permitido!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110682
+    m_Localized: "CWO01: [size]Tsc![/size] N\xE3o se pode tomar um drink em paz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110683
+    m_Localized: "CWO01: \xC9 duro ser dur\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110684
+    m_Localized: "CWO01: Eu n\xE3o mere\xE7o isso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110685
+    m_Localized: "CWO01: T\xE1 estragando minha pausa de almo\xE7o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110686
+    m_Localized: 'CW02: <wave>Hmm<wave>!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110687
+    m_Localized: "P05: Que cheiro \xE9 esse?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110688
+    m_Localized: "P05: Todo mundo tem que comer saud\xE1vel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110689
+    m_Localized: "P05: Isso \xE9... Pizza?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110690
+    m_Localized: 'CWO02: <wave>Hihi</wave>, ai para!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110691
+    m_Localized: 'CWO02: Faz cosquinha!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110692
+    m_Localized: "P08: Esse \xE9 meu lugar favorito."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110693
+    m_Localized: 'P01: Eu vim aqui pra jogar e me divertir.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110694
+    m_Localized: "P03: Oh, <bounce>visitante</bounce>, fica com o seu <color={0}>laser</color>,
+      \xE9 s\xF3 n\xE3o estragar a divers\xE3o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110695
+    m_Localized: "P02: T\xF4 aqui pra relaxar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110696
+    m_Localized: "P03: Oh, <bounce>visitante</bounce>, voc\xEA parece precisar relaxar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110697
+    m_Localized: 'CW01: <shake>Senhor</shake>..? Assine aqui antes de entrar!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110698
+    m_Localized: 'P04: Meu setup <wave>gamer</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110699
+    m_Localized: "P05: [size]Droga![/size] Emula\xE7\xE3o \xE9 dif\xEDcil demais
+      mesmo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110700
+    m_Localized: "CWO01: [size]Ei![/size] Quer briga, \xE9!?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110701
+    m_Localized: 'CWO01: Vem tranquilo!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110702
+    m_Localized: 'CWO01: Eu te arranco esse <color={0}>laser</color> na porrada!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110703
+    m_Localized: 'CWO01: Tu vai apanhar!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110704
+    m_Localized: "P06: Ele s\xF3 t\xE1 chapado de cafe\xEDna."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110705
+    m_Localized: "P06: O cara nunca tomou caf\xE9 antes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110706
+    m_Localized: "P06: D\xEA um desconto pra ele."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110707
+    m_Localized: "CW02: QUEM T\xC1 A\xCD?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110708
+    m_Localized: 'CW02: Quem esbarrou em mim?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110709
+    m_Localized: 'CW03: Quem esbarrou em mim?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110710
+    m_Localized: "CW03: QUEM T\xC1 A\xCD?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110711
+    m_Localized: "P07: FA\xC7A SEU TRABALHO! Conserta meu videogame."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110712
+    m_Localized: "J01: Eu n\xE3o consigo consertar isso..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110713
+    m_Localized: "J01: O console t\xE1 brickado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110714
+    m_Localized: "P07: E DA\xCD?! Conserta!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110715
+    m_Localized: "P08: [size]<bounce>COM LICEN\xC7A</bounce>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110716
+    m_Localized: 'P09: Minhas cartas!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110717
+    m_Localized: 'Harold: Ai ai ai!!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110718
+    m_Localized: 'Harold: Uau, belas cartas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110719
+    m_Localized: 'P09: ...Valeu?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110720
+    m_Localized: 'P12: [size]<bounce>EI</bounce>![/size] Eu tava ganhando!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110721
+    m_Localized: 'P11: [size]<bounce>HAH</bounce>![/size] Vai sonhando!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110722
+    m_Localized: "P10: ...Voc\xEAs mal terminaram o setup."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110723
+    m_Localized: 'P12: [size]<incr>FICA DE FORA DISSO</incr>!![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110724
+    m_Localized: 'P01: Eu sou seu chefe, entendeu?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110725
+    m_Localized: 'P01: Tem que se reportar a mim primeiro.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110726
+    m_Localized: "P01: Tecnicamente, eu t\xF4 acima de qualquer outro mundista."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110727
+    m_Localized: 'P02: Francamente...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110728
+    m_Localized: 'P02: Sou qualificada demais pra esse trabalho'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110729
+    m_Localized: 'CWO02: Eu devia receber adicional de periculosidade por isso.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110730
+    m_Localized: "CWO02: Esses consoles s\xE3o perigosos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110731
+    m_Localized: "CWO02: Risco de explos\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110732
+    m_Localized: 'Maximus: [size]<color={0}>Harold</color>?[/size] Ainda nessa, <wave>hein</wave>!?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110733
+    m_Localized: "Maximus: Tem como n\xE3o fazer isso ser sobre voc\xEA dessa vez?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110734
+    m_Localized: "Maximus: [size]Aaa[/size]<wave>ham</wave>! Ei turma, olhem aqui
+      pro gr\xE1fico!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110735
+    m_Localized: "Maximus: Servidores s\xE3o <wave>maneiros</wave>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110736
+    m_Localized: 'Maximus: Eles precisam de um sistema pra <wave>maneirar</wave>
+      o calor!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110737
+    m_Localized: 'Maximus: Entenderam? <wave>hahaha</wave>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110738
+    m_Localized: 'CWO03: Tome cuidado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110739
+    m_Localized: "Maximus: Sem interrup\xE7\xF5es, por favor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110740
+    m_Localized: 'CWO03: [size]Ih![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110741
+    m_Localized: "Maximus: Voc\xEAs dois! [size]<incr>PAREM</incr>![/size]"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110742
+    m_Localized: "P06: [size]<shake>Ugh</shake>![/size] S\xF3 me mata."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110743
+    m_Localized: "P05: N\xE3o suporto esse tal de Max..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110744
+    m_Localized: 'P04: Que palestra <wave>chaaaata</wave>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110745
+    m_Localized: "P04: [size]Ei![/size] \xC9 o <color={0}>Laser</color> <color={1}>Guy</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110746
+    m_Localized: 'P05: Eu prefiro tomar um laser do que ficar aqui...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110747
+    m_Localized: 'P06: Bebidinhas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110748
+    m_Localized: "CWO04: Droga, vou acabar processando algu\xE9m."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110749
+    m_Localized: "CWO04: [size]<shake>Aaah</shake>!![/size] Eu vou processar voc\xEA!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110750
+    m_Localized: 'CWO04: [rot]EITA![/rot]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110751
+    m_Localized: "CWO04: [size]<shake>T\xE1 bom</shake>!![/size] Eu vou processar
+      a empresa!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110752
+    m_Localized: 'CWO05: [size]NEM FERRANDO![/size]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110753
+    m_Localized: "CWO05: Voc\xEA sabe quanto tempo levou pra configurar tudo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110754
+    m_Localized: "CWO05: E voc\xEA estragou tudo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110755
+    m_Localized: 'Harold: <shake>Ai ai ai</shake>...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110756
+    m_Localized: 'doorNPC: Mais um!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110757
+    m_Localized: 'CWO05: Cuidado!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110758
+    m_Localized: 'CWO05: Que perigo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110759
+    m_Localized: 'CWO05: Nada de <color={0}>lasers</color> aqui!!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110760
+    m_Localized: "J01: <wave>Voc\xEA</wave> de novo n\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110761
+    m_Localized: 'J02: Ainda tamo limpando...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110762
+    m_Localized: 'J01: [fade]*suspiro*[/fade]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110763
+    m_Localized: "J02: N\xE3o consegue esperar um pouco, <bounce>n\xE9</bounce>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110764
+    m_Localized: 'P03: Aquele outro mundista voltou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110765
+    m_Localized: "P02: T\xE3o esquisito!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110766
+    m_Localized: "P02: T\xE3o divertido!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110767
+    m_Localized: "P02: T\xE3o interessante!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110768
+    m_Localized: "P03: Hmm... Pra tr\xE1s, por favor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110769
+    m_Localized: "P02: Desculpa, voc\xEA \xE9 mais fofo do outro lado do vidro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110770
+    m_Localized: "P11: \xC9 ele!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110771
+    m_Localized: 'P12: O <color={0}>Laser</color> <color={1}>Guy</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110772
+    m_Localized: "P11: Estamos numa pausa obrigat\xF3ria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110773
+    m_Localized: "P12: Isso \xE9 gra\xE7as a voc\xEA. Valeu!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110774
+    m_Localized: 'R01: <shake>Ei</shake>, cuidado!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110775
+    m_Localized: "R02: As esta\xE7\xF5es de trabalho est\xE3o uma <shake>bagun\xE7a</shake>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110776
+    m_Localized: "R03: T\xE1 ficando lotado aqui..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110777
+    m_Localized: 'CW02: Quanto tempo eu vou ter que esperar?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110778
+    m_Localized: "P09: Seu problema \xE9 que voc\xEA tem a mente fraca."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110779
+    m_Localized: "P07: Eu t\xF4 come\xE7ando a ir com a sua cara, <wave>boy</wave>
+      do <color={0}>laser</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110780
+    m_Localized: 'P06: Nem ligo mais pro <color={0}>laser</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110781
+    m_Localized: 'P10: Outro painel de porta ligou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110782
+    m_Localized: "P10: Vai l\xE1 ligar os outros!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110783
+    m_Localized: "P10: Voc\xEA consegue, <color={0}>Laser</color> <color={1}>Guy</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110784
+    m_Localized: "Harold: <wave>Ol\xE1</wave>?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110785
+    m_Localized: 'Harold: ... Finalmente sozinho.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110786
+    m_Localized: 'Harold: Ai ai ai... <shake>Meio</shake> ciclo...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110787
+    m_Localized: "Harold: Um projeto inteiro em s\xF3 <shake>meio</shake> ciclo..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110788
+    m_Localized: 'Harold: Vai ser hora extra toda hora...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110789
+    m_Localized: 'Harold: <shake>Eba</shake>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110790
+    m_Localized: 'P01: Uau! Eu gosto de <wave><color={0}>lasers</color></wave>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110791
+    m_Localized: "P03: Por que esse jogo \xE9 exclusivo pra VR?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110792
+    m_Localized: 'P04: Vamos vender tudo num bundle.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110793
+    m_Localized: 'P05: Precisamos impulsionar essas vendas!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110794
+    m_Localized: "P07: N\xE3o pode pegar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110795
+    m_Localized: 'P08: Quebrou!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110796
+    m_Localized: 'P07: Estamos ocupados aqui!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110797
+    m_Localized: "P08: Esse neg\xF3cio n\xE3o \xE9 barato."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110798
+    m_Localized: "P01: Refaz <wave>os c\xE1lculos</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110799
+    m_Localized: "P02: ... N\xE3o vai dar em nada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110800
+    m_Localized: "P01: D\xE1 um jeito de achar o or\xE7amento!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110801
+    m_Localized: 'P02: ... Dar um jeito?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110802
+    m_Localized: "P01: O que a gente pode fazer pra consertar o or\xE7amento?!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110803
+    m_Localized: 'P02: Cortes, eu acho...'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110804
+    m_Localized: "P02: D\xE1 o fora daqui com esse <color={0}>laser</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110805
+    m_Localized: "Harold: T\xF4 <shake>tentando</shake>..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110806
+    m_Localized: 'P02: Vamos demitir bagunceiros que nem <color={0}>esse cara</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110807
+    m_Localized: 'Harold: <shake>Naaam</shake>... Ai, ai ai.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110808
+    m_Localized: "P03: Se eu ganhasse um centavo pra cada jogo que estoura o or\xE7amento..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110809
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110810
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110811
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110812
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110813
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110814
+    m_Localized: 'Brad: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110815
+    m_Localized: 'Brad: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110816
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110817
+    m_Localized: 'Hunter: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110818
+    m_Localized: 'Preston: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110819
+    m_Localized: 'Preston: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110820
+    m_Localized: 'Diane: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110821
+    m_Localized: 'Mace: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110822
+    m_Localized: 'Lydia: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110823
+    m_Localized: 'Grant: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110824
+    m_Localized: 'Sloane: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110825
+    m_Localized: 'Sloane: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110826
+    m_Localized: 'Chad: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110827
+    m_Localized: 'Sergei: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110828
+    m_Localized: 'Kenji: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110829
+    m_Localized: 'Gary: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110830
+    m_Localized: 'Priya: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110831
+    m_Localized: 'Priya: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110832
+    m_Localized: 'Priya: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110833
+    m_Localized: 'Bjorn: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110834
+    m_Localized: 'Bjorn: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110835
+    m_Localized: 'Fatima: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110836
+    m_Localized: 'Bill: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110837
+    m_Localized: 'Chen: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110838
+    m_Localized: 'Elias: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110839
+    m_Localized: 'Sarah: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110840
+    m_Localized: 'Sarah: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110841
+    m_Localized: 'Marcus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110842
+    m_Localized: 'Trent: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110843
+    m_Localized: 'Yuri: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110844
+    m_Localized: 'Yuri: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110845
+    m_Localized: 'Yuri: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110846
+    m_Localized: 'Luke: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110847
+    m_Localized: 'Pliny: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110848
+    m_Localized: 'Zoe: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110849
+    m_Localized: 'Rocky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110850
+    m_Localized: 'Neon: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110851
+    m_Localized: 'Thorsten: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110852
+    m_Localized: 'Luna: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324594110853
+    m_Localized: 'Diego: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499072
+    m_Localized: 'Diego: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499073
+    m_Localized: 'Diego: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499074
+    m_Localized: 'Diego: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499075
+    m_Localized: 'Axel: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499076
+    m_Localized: 'Bea: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499077
+    m_Localized: 'Hiroshi: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499078
+    m_Localized: 'Oswald: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499079
+    m_Localized: 'Xavier: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499080
+    m_Localized: 'Artie: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499081
+    m_Localized: 'Artie: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499082
+    m_Localized: 'Rex: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499083
+    m_Localized: 'Rex: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499084
+    m_Localized: 'Morgana: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499085
+    m_Localized: 'Turbo: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499086
+    m_Localized: 'Ophelia: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499087
+    m_Localized: 'Jack: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499088
+    m_Localized: 'Sam: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499089
+    m_Localized: 'Sam: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499090
+    m_Localized: 'Dante: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499091
+    m_Localized: 'Felicity: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499092
+    m_Localized: 'Gordon: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499093
+    m_Localized: 'Ken: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499094
+    m_Localized: 'Lara: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499095
+    m_Localized: 'Mario: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499096
+    m_Localized: 'Angela: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499097
+    m_Localized: 'Jim: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499098
+    m_Localized: 'Jim: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499099
+    m_Localized: 'Dwight: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499100
+    m_Localized: 'Gabe: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499101
+    m_Localized: 'Creed: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499102
+    m_Localized: 'Plop: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499103
+    m_Localized: 'Philys: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499104
+    m_Localized: 'Bob: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499105
+    m_Localized: 'Hank: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499106
+    m_Localized: 'Hank: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499107
+    m_Localized: 'Erin: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499108
+    m_Localized: 'Stanley: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499109
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499110
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499111
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499112
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499113
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499114
+    m_Localized: 'Daenyra: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499115
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499116
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499117
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499118
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499119
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499120
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499121
+    m_Localized: 'Daenyra: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499122
+    m_Localized: 'Pliny: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499123
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499124
+    m_Localized: 'Daenyra: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499125
+    m_Localized: 'Daisy: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499126
+    m_Localized: 'Coworker_A: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499127
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499128
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499129
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499130
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499131
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499132
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499133
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499134
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499135
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499136
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499137
+    m_Localized: 'Coworker_B: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499138
+    m_Localized: 'Hugh: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499139
+    m_Localized: 'Hugh: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499140
+    m_Localized: 'Paul: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499141
+    m_Localized: 'Paul: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499142
+    m_Localized: 'Jack: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499143
+    m_Localized: 'Hugh: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499144
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499145
+    m_Localized: 'Karen: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499146
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499147
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499148
+    m_Localized: 'Maximus: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499149
+    m_Localized: 'Guillaume: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499150
+    m_Localized: 'Harold: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499151
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499152
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499153
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499154
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499155
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499156
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75970324602499157
+    m_Localized: 'Vicky: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380802564096
+    m_Localized: 'Kurt: Vou ajeitar isso tudo!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380794175488
+    m_Localized: "Jill: Meu prot\xF3tipo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380798369792
+    m_Localized: 'Kurt: O que houve?!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380823535617
+    m_Localized: "Harold: <color={0}>Bullets:Hit Hard</color>. \xC9 o nosso jogo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89762219405291520
+    m_Localized: "Ernest: Meirm\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89762219480788992
+    m_Localized: "Jill: Meu prot\xF3tipo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380777398272
+    m_Localized: "Ernest: Meirm\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380794175490
+    m_Localized: 'GeNova: Asssim?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380823535618
+    m_Localized: "Harold: <color={0}>Soccer Sucker</color>. Lucra uma nota com micro-transa\xE7\xF5es."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380823535619
+    m_Localized: "Harold: <color={0}>Kill the Gods III</color>. J\xE1 \xE9 o nono
+      jogo da franquia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380794175489
+    m_Localized: 'GeNova: Aqui, conceptsss de arma novoss.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380802564097
+    m_Localized: 'Kurt: Deixa comigo, <color={0}>Maximus</color>!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95203380823535616
+    m_Localized: "Harold: <color={0}>Velocity Based Speed</color>. Corrida das bem
+      r\xE1pidas, <wave>eu acho</wave>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666106704277504
+    m_Localized: "Brian_Cutscene: Sauda\xE7\xF5es, <color={0}>Harold</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666106704277505
+    m_Localized: 'Brian_Cutscene: Sou o B.R.I.A.N., seu <incr>B</incr>io <incr>R</incr>esources
+      <incr>I</incr>nteractive <incr>A</incr>ssistant <incr>N</incr>etwork.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666106704277506
+    m_Localized: "Brian_Cutscene: Bem-vindo \xE0 sua esta\xE7\xE3o de trabalho da
+      <color={0}>Sovereign Entertainment</color>. Este desktop \xE9 sua segunda casa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666106704277507
+    m_Localized: "Brian_Cutscene: Voc\xEA pode acessar o seu <color={0}>Email</color>
+      para verificar mensagens dos seus colegas e superiores."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666106704277508
+    m_Localized: "Brian_Cutscene: E quando estiver pronto para come\xE7ar suas tarefas,
+      basta abrir as <color={0}>Demandas</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95970410489131008
+    m_Localized: "Brian_Cutscene: Sauda\xE7\xF5es, <color={0}>Harold</color>!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95970410535268352
+    m_Localized: "Brian_Cutscene: Detectei que voc\xEA se conectou a uma esta\xE7\xE3o
+      de trabalho remota a partir de <color={0}>Capital Prime</color>."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95970410535268353
+    m_Localized: "Brian_Cutscene: Bem-vindo \xE0 maior ecumen\xF3pole da gal\xE1xia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95970410535268354
+    m_Localized: "Brian_Cutscene: A hora do nosso t\xE3o aguardado pitch na <color={0}>GG
+      Inc.</color> se aproxima."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95970410535268355
+    m_Localized: 'Brian_Cutscene: Quando estiver pronto para se reunir com nossos
+      investidores, abra as <color={0}>Demandas</color>.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96005137170378754
+    m_Localized: "Brian_Blurb: [rot]Isso faz c\xF3cegas[/rot]! Brincadeira, eu n\xE3o
+      possuo \xF3rg\xE3os sensoriais."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720419020803
+    m_Localized: "Brian_Blurb: [rot]Isso faz c\xF3cegas[/rot]! Brincadeira, eu n\xE3o
+      possuo \xF3rg\xE3os sensoriais."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96005137170378755
+    m_Localized: "Brian_Blurb: Estou \xE0 sua disposi\xE7\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720419020804
+    m_Localized: "Brian_Blurb: Estou \xE0 sua disposi\xE7\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97802979476189184
+    m_Localized: 'Harold: Laseeeeer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720419020802
+    m_Localized: "Brian_Blurb: Voc\xEA tem  <color={0}>Demandas</color> que precisam
+      da sua aten\xE7\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720158973952
+    m_Localized: "Brian_Blurb: Estarei bem aqui no canto... A apenas um clique de
+      voc\xEA."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720419020800
+    m_Localized: "Brian_Blurb: Voc\xEA tem novas notifica\xE7\xF5es!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97733720419020801
+    m_Localized: "Brian_Blurb: Voc\xEA tem um <color={0}>Email</color> n\xE3o lido!"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

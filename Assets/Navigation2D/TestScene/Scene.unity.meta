@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: e408a5d2a26f69a4b867a46b961215dd
+DefaultImporter:
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/TestScene/Scene.unity
+  uploadId: 474195

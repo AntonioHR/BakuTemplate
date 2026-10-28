@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6497caf4150d495183cb253d2e5e090b, type: 3}
+  m_Name: Floating Message Configs
+  m_EditorClassIdentifier: 
+  messageContainerPrefab: {fileID: 3719341142874374640, guid: 1d83dc0d38486754982b863f5932983b, type: 3}
+  messagePrefab: {fileID: 3475683621128556990, guid: be1dd9b60d5e2bd499717d9eba58528a, type: 3}
+  globalMessagePrefab: {fileID: 3475683621128556990, guid: 785899ba897cef34d936a0180653b157, type: 3}
+  upMovement: 150
+  appearTime: 0.5
+  stayTime: 1
+  hideTime: 0.5
+  canvasId: system

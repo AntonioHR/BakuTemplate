@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faceca89449f43f2a9e997b8b28aa814, type: 3}
+  m_Name: Laser Guy Desktop Cutscene Runner Installer
+  m_EditorClassIdentifier: PointNSheep.LaserGuy::PointNSheep.BakuEngine.Dialogue.Installers.LaserGuyDesktopCutsceneRunnerInstaller
+  runnerPrefab: {fileID: 8196457298845753109, guid: 389b9827f8911ef469f53b82ea6d5338, type: 3}
+  runningCutsceneVar: {fileID: 11400000, guid: f9c914729c3d54b43b2f1964750d55ad, type: 2}
+  disablePlayerDuringCutscenes: 0

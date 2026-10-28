@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e117447cb6b144b398b98796b2540b56
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/Navigation2D.asmdef
+  uploadId: 474195

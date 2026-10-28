@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetSettings
+  m_DefaultGroup: 5bce37001699812458550f579f03475c
+  m_currentHash:
+    serializedVersion: 2
+    Hash: d85c61b9b711655fe4ccadb75f3e476f
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_InternalIdNamingMode: 0
+  m_InternalBundleIdMode: 1
+  m_AssetLoadMode: 0
+  m_BundledAssetProviderType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_AssetBundleProviderType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_EnableJsonCatalog: 0
+  m_NonRecursiveBuilding: 1
+  m_AllowNestedBundleFolders: 0
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_UseUWRForLocalBundles: 0
+  m_BundleTimeout: 0
+  m_BundleRetryCount: 0
+  m_BundleRedirectLimit: -1
+  m_SharedBundleSettings: 0
+  m_SharedBundleSettingsCustomGroupIndex: 0
+  m_simulatedLoadDelay: 0.1
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_BuiltInBundleNaming: 0
+  mBuiltInBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 
+  m_RemoteCatalogLoadPath:
+    m_Id: 
+  m_ContentStateBuildPathProfileVariableName: 
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: fec181d75e84ed34fa1af7dbb72a8f0a, type: 2}
+  - {fileID: 11400000, guid: 32f5f95394ef91a458a0f76c2236cac6, type: 2}
+  - {fileID: 11400000, guid: ed9eaf71eb57b054abdd11051864e492, type: 2}
+  - {fileID: 11400000, guid: d6ac06e786a8221449bb10d9594d7b2a, type: 2}
+  - {fileID: 11400000, guid: fa99c68c70d088f42ba0c18f19c3e0ef, type: 2}
+  - {fileID: 11400000, guid: 04295898a37aa41478590ff7db5b132e, type: 2}
+  m_BuildSettings:
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: b880e84041793d4478d1c34f6cbd87f4
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 211967d759313164b9baa7d6853773c9
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: 3c4deffcdab85604ea62ed1a56b41a97
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: 4976a02bded38ad429d4b17893a1662c
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: bb05c347d1d50694fa2dc0e77f954266
+        m_Value: <undefined>
+      - m_Id: d542c8cf579235048aa49172003ad1f9
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+    m_ProfileEntryNames:
+    - m_Id: 211967d759313164b9baa7d6853773c9
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: 3c4deffcdab85604ea62ed1a56b41a97
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 4976a02bded38ad429d4b17893a1662c
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: bb05c347d1d50694fa2dc0e77f954266
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: d542c8cf579235048aa49172003ad1f9
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - Locale
+    - Locale-en
+    - Locale-pt-BR
+    - Locale-es
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: e8802e13b4afd0a48825c4a6ce3c9f74, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 2
+  m_DataBuilders:
+  - {fileID: 11400000, guid: cbb50f288dd12cd45ae876b05f5f6e18, type: 2}
+  - {fileID: 11400000, guid: f1dd1c1cdc3bc334ebde11546a047a64, type: 2}
+  - {fileID: 11400000, guid: 7909ad20a9c07714ea04ed6a779fa120, type: 2}
+  m_ActiveProfileId: b880e84041793d4478d1c34f6cbd87f4

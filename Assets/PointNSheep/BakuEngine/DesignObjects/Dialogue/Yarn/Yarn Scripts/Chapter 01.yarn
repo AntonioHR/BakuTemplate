@@ -1,0 +1,44 @@
+﻿title: Chapter_01
+position: -342,-114
+---
+<<enable cam_a>>
+<<wait  1.5>>
+Harold: ... #auto
+Harold: He- #auto
+Harold: Hey There #auto
+Coworker_C: Hey there my frend
+Coworker_C: How's it going?
+    -> Pretty good
+        Harold: Pretty Good!
+    -> I'm going insane
+        Harold: Haha, I'm going insane!
+        Coworker_C: ... #auto
+        Coworker_C: Oh my
+<<disable cam_a>>
+===
+title: Blurbs_B
+position: 62,218
+---
+=> Coworker_B: Look, it's laser Guy! <<once>>
+=> Coworker_B: Careful with that Laser!
+===
+title: Blurbs_A
+when: once
+position: -25,-163
+---
+Coworker_A: Hey there Harold! #auto
+Harold: Hi..Hi! Good Morning
+===
+title: Blurbs_A
+when: once
+position: 210,-158
+---
+Harold: Sorry for the, you know...#auto:.5
+Coworker_A: No worries, remember to breathe slow and deep!
+===
+title: Blurbs_A
+when: always
+position: 210,-158
+---
+Coworker_A: Remember, Deep breaths! #auto
+===

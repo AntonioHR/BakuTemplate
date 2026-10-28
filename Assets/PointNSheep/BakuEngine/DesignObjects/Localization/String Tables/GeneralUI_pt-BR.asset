@@ -1,0 +1,424 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: GeneralUI_pt-BR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 1db65317d8fbbea4d88b935d9672b1bc, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 5031899967859720477
+  m_TableData:
+  - m_Id: 153149190144
+    m_Localized: "BOT\xC3O VAZIO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 278638571520
+    m_Localized: Jogar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 482255253504
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 620444987392
+    m_Localized: Sair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10299048931328
+    m_Localized: "Sala Conclu\xEDda"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10505945559040
+    m_Localized: Se Lascou!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1814539086016512
+    m_Localized: "V\xE1 Simbora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35495168067448832
+    m_Localized: "Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497297842745344
+    m_Localized: BEM VINDO DE VOLTA,
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35497475354079232
+    m_Localized: Laser Guy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35523828484878336
+    m_Localized: Deletar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524042159501312
+    m_Localized: Jogar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35524204483260416
+    m_Localized: Novo Jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35527911459467264
+    m_Localized: Vazio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35528170860392448
+    m_Localized: Slot {0}
+    m_Metadata:
+      m_Items:
+      - rid: 5031899967859720477
+  - m_Id: 36513808690655232
+    m_Localized: Tem certeza de que quer deletar esse save slot?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554823745089536
+    m_Localized: Cancelar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36554950769586176
+    m_Localized: Confirmar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37198707345010688
+    m_Localized: B.R.I.A.N.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37199137202450432
+    m_Localized: Inicie o sistema e comece a trabalhar!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37204192630616064
+    m_Localized: Entrada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39078586025979904
+    m_Localized: Programas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39081081808826368
+    m_Localized: Demandas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39084973628010496
+    m_Localized: Encerrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39114652837687296
+    m_Localized: Emails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41605496845053952
+    m_Localized: Iniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42768464962072576
+    m_Localized: Selecione uma sala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44858108780425216
+    m_Localized: Pausa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860310521589760
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860464834228224
+    m_Localized: Reiniciar Sala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860595910422528
+    m_Localized: "Reiniciar Cap\xEDtulo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44860706547773440
+    m_Localized: "Retornar \xE0 \xE1rea de trabalho "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46705738561040384
+    m_Localized: "Melhores Pontua\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46706040269910016
+    m_Localized: "Cap\xEDtulo Conclu\xEDdo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736338005209088
+    m_Localized: "Retornar \xE0 \xE1rea de trabalho"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46736817992970240
+    m_Localized: 'Mortes totais:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46737433364475904
+    m_Localized: 'Tempo Total:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46738096546852864
+    m_Localized: CDs Coletados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277561148059648
+    m_Localized: "Isso est\xE1 indispon\xEDvel por enquanto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50277956784173056
+    m_Localized: Clique duas vezes para sair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418685892308992
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50418823884910592
+    m_Localized: Traje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50419140093489152
+    m_Localized: "Aqui \xE9 onde voc\xEA vai para trabalhar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50420561681526784
+    m_Localized: "Vai embora t\xE3o cedo?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52168347036889088
+    m_Localized: CDs Coletados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180282558066688
+    m_Localized: "Voc\xEA voltar\xE1 ao in\xEDcio da sala"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52180667427401728
+    m_Localized: "Voc\xEA retornar\xE1 ao in\xEDcio do cap\xEDtulo. CDs coletados
+      e salas desbloqueadas n\xE3o ser\xE3o perdidas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52181097830100992
+    m_Localized: "Seu progresso ser\xE1 salvo e voc\xEA poder\xE1 retomar a partir
+      dessa sala no app de Demandas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52441712280678400
+    m_Localized: Total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52829849687371776
+    m_Localized: "Deseja encerrar a sess\xE3o?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52856594759102464
+    m_Localized: Gostaria de sair de Laser Guy?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52886681986478080
+    m_Localized: Melhor Tempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52887155074609152
+    m_Localized: Menor Quantidade de morte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334803073347584
+    m_Localized: CDs Coletados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55334996388818944
+    m_Localized: Sala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55335226568028160
+    m_Localized: "A soma das melhores pontua\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80806518884610048
+    m_Localized: "Edite suas configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80808184602112000
+    m_Localized: "Configura\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810246358380544
+    m_Localized: LEGENDA VAZIA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80810529008332800
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81142863901437952
+    m_Localized: "Configura\xE7\xF5es Gerais"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81154677972348928
+    m_Localized: "Configura\xE7\xF5es de V\xEDdeo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81165993701224448
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81167347719024640
+    m_Localized: 'Filtro CRT
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176447286718464
+    m_Localized: Tela Cheia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81176624978407424
+    m_Localized: "Vibra\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180293736116224
+    m_Localized: Efeitos Sonoros
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81180452796706816
+    m_Localized: Sons de Interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83327444222160896
+    m_Localized: Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83330061090369536
+    m_Localized: "Junte-se ao nosso discord para ter as not\xEDcias mais atuais e
+      nos dar sua opini\xE3o!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83340138014781440
+    m_Localized: Abrir Discord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83339859294892032
+    m_Localized: "Obrigado por jogar a demo de Laser Guy! Se quiser, voc\xEA pode
+      entrar no nosso Discord para enviar feedback e ficar por dentro das \xFAltimas
+      novidades."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83612852638134272
+    m_Localized: "Voc\xEA vai abrir o Discord externamente. Deseja Prosseguir?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86230807473500160
+    m_Localized: Clique para expandir imagem e abrir galeria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86239946882887680
+    m_Localized: 'De: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86240083050967040
+    m_Localized: 'Para: '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88072585742856192
+    m_Localized: "{cds_found}/{cds_required} CDs encontrados no cap\xEDtulo  {chapter_index}"
+    m_Metadata:
+      m_Items:
+      - rid: 5031899967859720477
+  - m_Id: 88033197600223232
+    m_Localized: Dados insuficientes para carregar anexo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88040741676724224
+    m_Localized: Selecione um email para ler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88747978028167168
+    m_Localized: Anexos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753406283821056
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 88753797398474752
+    m_Localized: Se atualize com os comunicados da empresa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89774733992079360
+    m_Localized: Coletar CDs desbloqueia recompensas de emails secretos!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89778216229089280
+    m_Localized: Emails
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93397204418899968
+    m_Localized: "Vibra\xE7\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96009621917347840
+    m_Localized: Conversar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450462681051136
+    m_Localized: Dados faltando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101450792105881600
+    m_Localized: Equipar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101452900163072000
+    m_Localized: Selectionar Skins
+    m_Metadata:
+      m_Items: []
+  - m_Id: 101458774256463872
+    m_Localized: "Personalize sua apar\xEAncia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102569591542591488
+    m_Localized: Bloqueado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102570000923439104
+    m_Localized: "{0}/{1} CDs encontrados no cap\xEDtulo  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571094525292544
+    m_Localized: "Desbloqueie o cap\xEDtulo {2} para desbloquear a skin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102571292492247040
+    m_Localized: '[HOW TO UNLOCK?]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102574341168246784
+    m_Localized: BLOQUEADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95666082599612416
+    m_Localized: B.R.I.A.N.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 5031899967859720477
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 35528170860392448
+        - id: 88072585742856192

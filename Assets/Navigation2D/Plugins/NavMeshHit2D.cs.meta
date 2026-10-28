@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 7f422d05690244918f154b1c8f442a74
+timeCreated: 1641718261
+AssetOrigin:
+  serializedVersion: 1
+  productId: 35803
+  packageName: Navigation2D (Pathfinding for 2D Games)
+  packageVersion: 1.31
+  assetPath: Assets/Navigation2D/Plugins/NavMeshHit2D.cs
+  uploadId: 474195

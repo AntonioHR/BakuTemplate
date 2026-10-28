@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5843ded3541f1a74ea98b4b137f284c3, type: 3}
+  m_Name: Time Manipulation Configs
+  m_EditorClassIdentifier: 
+  IsFrozenVar: {fileID: 11400000, guid: a64d19cc475b6a841a35ff3f71f5f2df, type: 2}
+  presets:
+    list: []
+    keyCollision: 0

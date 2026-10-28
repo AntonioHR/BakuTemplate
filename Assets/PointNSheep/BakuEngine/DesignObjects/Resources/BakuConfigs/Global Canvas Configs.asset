@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8c6a1f27a4cb6f43827819ecdc31163, type: 3}
+  m_Name: Global Canvas Configs
+  m_EditorClassIdentifier: 
+  canvasPrefab: {fileID: 6855401390635713395, guid: cf8908a02ab096c4993d4a2d0965fd17, type: 3}
+  defaultCanvasConfigs:
+    id: general
+    order: 4
+    canvasOverride: {fileID: 0}
+  canvasConfigs:
+  - id: system
+    order: 500
+    canvasOverride: {fileID: 0}
+  - id: dialogue
+    order: 1
+    canvasOverride: {fileID: 0}
+  - id: overlay_monitor
+    order: 600
+    canvasOverride: {fileID: 985885883170692706, guid: 83d44bd91932dc241b3edf2a67cc38fb, type: 3}
+  - id: overlay_slide
+    order: 550
+    canvasOverride: {fileID: 985885883170692706, guid: 83d44bd91932dc241b3edf2a67cc38fb, type: 3}
+  - id: desktop_window
+    order: 300
+    canvasOverride: {fileID: 0}
+  - id: gameplay_overlay
+    order: 800
+    canvasOverride: {fileID: 985885883170692706, guid: 83d44bd91932dc241b3edf2a67cc38fb, type: 3}
