@@ -50,6 +50,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: bc282d2f72028ac4280015464f357c1c, type: 2}
   - {fileID: 11400000, guid: f1826af98435d724cb9be20c998c9793, type: 2}
   - {fileID: 11400000, guid: c725dbe899ad1ff4c9bc7401359c57f0, type: 2}
+  - {fileID: 11400000, guid: c5387b4304d5813478af157c75ca2d62, type: 2}
   _monoInstallers:
   - {fileID: -2644971185216104596}
   _installerPrefabs: []

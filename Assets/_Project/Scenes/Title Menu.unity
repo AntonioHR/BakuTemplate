@@ -188,8 +188,8 @@ Canvas:
   m_GameObject: {fileID: 773382939}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
+  m_RenderMode: 1
+  m_Camera: {fileID: 1640855239}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -296,6 +296,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.Views.MainMenu.MainMenuInstaller
   viewInstance: {fileID: 773382944}
+--- !u!20 &1640855239 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 8785922198183833711, guid: 2ae96d4e13261274588282c2553d4973, type: 3}
+  m_PrefabInstance: {fileID: 1840333576}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1840333576
 PrefabInstance:
   m_ObjectHideFlags: 0
