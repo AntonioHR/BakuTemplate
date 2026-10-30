@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace PointNSheep.BakuEngine.GameStructure.Chapters
 {
-	[ProjectService]
+	// [ProjectService]
 	public class ProjectChaptersInfoService : BakuService
 	{
 		private readonly List<IChapterDefinition> _chapters;

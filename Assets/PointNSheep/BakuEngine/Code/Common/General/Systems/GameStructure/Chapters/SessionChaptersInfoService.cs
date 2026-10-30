@@ -12,7 +12,7 @@ using Zenject;
 
 namespace PointNSheep.BakuEngine.GameStructure.Chapters
 {
-	[SessionService]
+	// [SessionService]
 	public class SessionChaptersInfoService : PersistentBakuService<StoryProgress>, IChapterProgressInfoProvider
 	{
 		private readonly List<IChapterDefinition> _chapters;

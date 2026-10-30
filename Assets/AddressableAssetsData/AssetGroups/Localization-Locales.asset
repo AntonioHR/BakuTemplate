@@ -21,12 +21,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 5d8dd44a7e76806409caba4a1f63cb42
-    m_Address: Spanish (es)
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b4b5b9cb5d7a72e479b197414b5806f9
     m_Address: Portuguese (Brazil) (pt-BR)
     m_ReadOnly: 1

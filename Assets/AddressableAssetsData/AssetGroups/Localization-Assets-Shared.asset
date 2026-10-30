@@ -27,24 +27,6 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: ce5b086a2450efa439f74ac079bc2ed6
-    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/Emails
-      Shared Data.asset
-    m_ReadOnly: 1
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: d9b59861965a07d42805e17c06e979c8
-    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/Items
-      Shared Data.asset
-    m_ReadOnly: 1
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e110e340487495e46bd886305f30b10d
-    m_Address: Assets/PointNSheep/BakuEngine/DesignObjects/Localization/String Tables/ChapterInfo
-      Shared Data.asset
-    m_ReadOnly: 1
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: 177dac908ca26084bb08e9b5b506e7b8, type: 2}
   m_SchemaSet:

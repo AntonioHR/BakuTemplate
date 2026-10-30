@@ -15,26 +15,8 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-English (en)
   m_GUID: 222c7db29e376604e8ec56a96c6e6841
   m_SerializeEntries:
-  - m_GUID: 1d7981b72259d274984e26bd232e4d5d
-    m_Address: Emails_en
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale-en
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 3c5cb28cc1427744fa88e99bd8e6dcbc
-    m_Address: ChapterInfo_en
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale-en
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 62754463fac703c4b8a9cba6bcc1c6c0
     m_Address: GeneralUI_en
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale-en
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9fc76b8bdf4dfbc41a56d1a0413fd8b6
-    m_Address: Items_en
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en

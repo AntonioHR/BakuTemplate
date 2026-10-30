@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 426602320784458485}
-  - component: {fileID: 9011406597681411948}
   - component: {fileID: 297144895698215273}
   - component: {fileID: 6375323801940229452}
   - component: {fileID: 3964914992171133005}
@@ -34,23 +33,8 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4875503107318503273}
-  - {fileID: 2248817142843818290}
-  - {fileID: 6429255485083035023}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &9011406597681411948
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2274765770429545870}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06042dcd614e44398f60927c7c3a3940, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: PointNSheep.LaserGuy::PointNSheep.LaserGuy.GameStructure.ShowMonitorOverlay
-  instantly: 0
 --- !u!114 &297144895698215273
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66,8 +50,7 @@ MonoBehaviour:
   bakuAction:
     steps:
     - minDuration: 0.5
-      behaviours:
-      - rid: 6736786387688489115
+      behaviours: []
     - minDuration: 0
       behaviours:
       - rid: 6736786229189673439
@@ -103,63 +86,16 @@ MonoBehaviour:
         - {fileID: 7248057595735037804}
         beginBehaviour: 0
         completeBehaviour: 2
-    - rid: 6736786387688489115
-      type: {class: BakuToggleActivationStepBehaviour, ns: PointNSheep.BakuEngine.BakuActions.StepBehaviours, asm: PointNSheep.BakuEngine}
-      data:
-        targets:
-        - {fileID: 7428344660164114798}
-        beginBehaviour: 0
-        completeBehaviour: 2
     - rid: 6736786387688489168
       type: {class: FireGenericTriggerStepBehaviour, ns: PointNSheep.BakuEngine.BakuActions.StepBehaviours, asm: PointNSheep.BakuEngine}
       data:
         fireTime: 0.9
-        triggers:
-        - rid: 6736786387688489169
-    - rid: 6736786387688489169
-      type: {class: UnityEventTrigger, ns: PointNSheep.BakuEngine.Utils, asm: PointNSheep.BakuEngine}
-      data:
-        result:
-          m_PersistentCalls:
-            m_Calls:
-            - m_Target: {fileID: 7528393543318890596}
-              m_TargetAssemblyTypeName: PointNSheep.LaserGuy.Effects.CrtGlitchEffectTrigger,
-                PointNSheep.LaserGuy
-              m_MethodName: Fire
-              m_Mode: 1
-              m_Arguments:
-                m_ObjectArgument: {fileID: 0}
-                m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-                m_IntArgument: 0
-                m_FloatArgument: 0
-                m_StringArgument: 
-                m_BoolArgument: 0
-              m_CallState: 2
+        triggers: []
     - rid: 6736786387688489195
       type: {class: FireGenericTriggerStepBehaviour, ns: PointNSheep.BakuEngine.BakuActions.StepBehaviours, asm: PointNSheep.BakuEngine}
       data:
         fireTime: 0
-        triggers:
-        - rid: 6736786387688489196
-    - rid: 6736786387688489196
-      type: {class: UnityEventTrigger, ns: PointNSheep.BakuEngine.Utils, asm: PointNSheep.BakuEngine}
-      data:
-        result:
-          m_PersistentCalls:
-            m_Calls:
-            - m_Target: {fileID: 7528393543318890596}
-              m_TargetAssemblyTypeName: PointNSheep.LaserGuy.Effects.CrtGlitchEffectTrigger,
-                PointNSheep.LaserGuy
-              m_MethodName: Fire
-              m_Mode: 1
-              m_Arguments:
-                m_ObjectArgument: {fileID: 0}
-                m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-                m_IntArgument: 0
-                m_FloatArgument: 0
-                m_StringArgument: 
-                m_BoolArgument: 0
-              m_CallState: 2
+        triggers: []
 --- !u!114 &6375323801940229452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -188,105 +124,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77120af302a241afa0db53f2aa04686c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.BakuActions.BakuActionsRunner
---- !u!1 &6453650669149632047
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6429255485083035023}
-  - component: {fileID: 7528393543318890596}
-  m_Layer: 0
-  m_Name: CRT Glitch
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6429255485083035023
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6453650669149632047}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 426602320784458485}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7528393543318890596
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6453650669149632047}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7916e1077f524b8ea8c3d86dad93dd53, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: PointNSheep.LaserGuy::PointNSheep.LaserGuy.Effects.CrtGlitchEffectTrigger
-  repeatable: 1
-  triggerDelay: 0
-  fireOnStart: 0
-  AutoTriggerBy: 0
-  targetTag: 
-  fireOnStay: 0
-  touchRepeatDelay: 1.5
---- !u!1 &7226849804096368142
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2248817142843818290}
-  - component: {fileID: 7428344660164114798}
-  m_Layer: 0
-  m_Name: Disable CRT
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2248817142843818290
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7226849804096368142}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 426602320784458485}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7428344660164114798
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7226849804096368142}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2f1377005acb46a0a913bbc97b00e228, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: PointNSheep.LaserGuy::PointNSheep.LaserGuy.Effects.BlockCrtEffectToggle
-  autoInit: 1
-  startingState: 1
-  disableBehaviour: 0
-  enableBehaviour: 0
 --- !u!1 &8170550771329488059
 GameObject:
   m_ObjectHideFlags: 0
@@ -418,9 +255,6 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1717923515047941094, guid: db80f07eeb954884794d4d1964431cc8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 3077248789557984934}
     - targetCorrespondingSourceObject: {fileID: 1717923515047941094, guid: db80f07eeb954884794d4d1964431cc8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 156696399005836527}
@@ -618,109 +452,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 87791488455946c6a09f89a949e30c50, type: 3}
   m_Name: 
   m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.Utils.ActivationToggle
---- !u!1001 &8437556016878937823
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 4875503107318503273}
-    m_Modifications:
-    - target: {fileID: 2232375661269824393, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_Name
-      value: Mouse Restriction Area
-      objectReference: {fileID: 0}
-    - target: {fileID: 2232375661269824393, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_Pivot.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_Pivot.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: -162.65
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: -217.67
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -9.009766
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 41.18994
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
---- !u!224 &3077248789557984934 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 6894075371375679609, guid: 07ac0e7233d949e41b16f13314286264, type: 3}
-  m_PrefabInstance: {fileID: 8437556016878937823}
-  m_PrefabAsset: {fileID: 0}

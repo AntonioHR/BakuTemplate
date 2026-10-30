@@ -184,8 +184,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.Utils.ActivationToggle
   autoInit: 1
   startingState: 0
-  disableBehaviour: 0
   enableBehaviour: 0
+  disableBehaviour: 0
   mode: 0
   objects: []
   invertedObjects: []
@@ -544,10 +544,10 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -651520030
-      Data2: 1185035704
-      Data3: 428907648
-      Data4: -1875678793
+      Data1: -1337255237
+      Data2: 1262064248
+      Data3: 1271035525
+      Data4: 181776357
     Path: event:/UI/PnS/Splash/Sheep_Click
   Event: 
   EventPlayTrigger: 0

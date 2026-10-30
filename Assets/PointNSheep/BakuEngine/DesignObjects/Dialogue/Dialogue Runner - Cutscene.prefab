@@ -169,6 +169,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7064347422497985899}
   - component: {fileID: 4533349701287885354}
+  - component: {fileID: 2225937295986486965}
   m_Layer: 0
   m_Name: Line Advancer
   m_TagString: Untagged
@@ -209,19 +210,38 @@ MonoBehaviour:
   multiAdvanceIsCancel: 0
   advanceRequestsBeforeCancellingLine: 1
   inputMode: 0
+  hasTransferredLegacyMapping: 1
+  legacyHurryUpLineAction: {fileID: -1919755245823489109, guid: 3df8a48bbba0c8c4b8626c274a94d6e7, type: 3}
+  legacyNextLineAction: {fileID: 0}
+  legacyHurryUpOptionsAction: {fileID: 0}
+  legacyCancelDialogueAction: {fileID: 0}
+  legacyEnableActions: 1
+  legacyHurryUpLineAxis: Jump
+  legacyNextLineAxis: Cancel
+  legacyHurryUpOptionsAxis: Jump
+  legacyCancelDialogueAxis: 
+  legacyHurryUpLineKeyCode: 32
+  legacyNextLineKeyCode: 27
+  legacyHurryUpOptionsKeyCode: 32
+  legacyCancelDialogueKeyCode: 0
+--- !u!114 &2225937295986486965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5135448872138015516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f86c840d98d44410792d746cc2ceaa66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: YarnSpinner.Unity::Yarn.Unity.LineAdvancerInput.InputActions
+  lineAdvancer: {fileID: 4533349701287885354}
   hurryUpLineAction: {fileID: -1919755245823489109, guid: 3df8a48bbba0c8c4b8626c274a94d6e7, type: 3}
   nextLineAction: {fileID: 0}
   hurryUpOptionsAction: {fileID: 0}
   cancelDialogueAction: {fileID: 0}
   enableActions: 1
-  hurryUpLineAxis: Jump
-  nextLineAxis: Cancel
-  hurryUpOptionsAxis: Jump
-  cancelDialogueAxis: 
-  hurryUpLineKeyCode: 32
-  nextLineKeyCode: 27
-  hurryUpOptionsKeyCode: 32
-  cancelDialogueKeyCode: 0
 --- !u!1 &7861666216822914413
 GameObject:
   m_ObjectHideFlags: 0
@@ -455,6 +475,14 @@ PrefabInstance:
       propertyPath: lineAdvancer
       value: 
       objectReference: {fileID: 4533349701287885354}
+    - target: {fileID: 417769042582659494, guid: 129215d3a3662174da7fae3ebaab069e, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 417769042582659494, guid: 129215d3a3662174da7fae3ebaab069e, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 3619264562039163587, guid: 129215d3a3662174da7fae3ebaab069e, type: 3}
       propertyPath: m_Name
       value: Baku Line Presenter - Bubble
@@ -635,6 +663,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8771073207526578764, guid: 129215d3a3662174da7fae3ebaab069e, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 8771073207526578764, guid: 129215d3a3662174da7fae3ebaab069e, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -768,6 +804,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2271660513645992749, guid: 3eaac735a7d64b344bdf292390de0496, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2271660513645992749, guid: 3eaac735a7d64b344bdf292390de0496, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 3101563064569263159, guid: 3eaac735a7d64b344bdf292390de0496, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0

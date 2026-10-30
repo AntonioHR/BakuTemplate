@@ -29,7 +29,7 @@ namespace PointNSheep.BakuEngine.Editor.Editor.Modules.GameStructure
 
             var configs = LoadConfigs();
             if (configs == null || string.IsNullOrEmpty(configs.chapterContextScene)
-                || string.IsNullOrEmpty(configs.sessionContextScene))
+                || string.IsNullOrEmpty(configs.sessionContextScene) && configs.chaptersEnabled)
             {
                 Debug.LogError(
                     "BakuEngineConfigs not found or Chapter Context scene name not set."

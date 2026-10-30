@@ -12,7 +12,9 @@ namespace PointNSheep.BakuEngine.Common.Core
 		public string sessionContextScene;
 		
 		
-		[Scene]
+		public bool chaptersEnabled;
+		[Scene, ShowIf(nameof(chaptersEnabled))]
 		public string chapterContextScene;
+
 	}
 }
