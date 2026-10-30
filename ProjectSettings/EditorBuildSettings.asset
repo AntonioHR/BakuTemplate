@@ -9,22 +9,22 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/PointNSheep/BakuEngine/Scenes/Splash.unity
+    path: Assets/_Project/Scenes/Core/Splash.unity
     guid: 1aaaeb3070dd3fb4296b20f02aac16a2
   - enabled: 1
-    path: Assets/_Project/Design Objects/ChapterBased/Scenes/Context_Chapter.unity
+    path: Assets/_Project/Design Objects/General/Modules/ChapterBased/Scenes/Context_Chapter.unity
     guid: b4d5cf06998b1c34abdfe81b3460d2d1
   - enabled: 1
-    path: Assets/_Project/Scenes/Contexts/Context_Session.unity
+    path: Assets/_Project/Scenes/Core/Contexts/Context_Session.unity
     guid: 1da1391147ca06941b896ea4440fd9fa
   - enabled: 1
-    path: Assets/_Project/Scenes/Gameplay Room.unity
+    path: Assets/_Project/Scenes/Core/Gameplay Room.unity
     guid: 9dde31bf46c9fae4b85bb689eaf688f6
   - enabled: 1
-    path: Assets/_Project/Scenes/Session Menu.unity
+    path: Assets/_Project/Scenes/Core/Session Menu.unity
     guid: c1c3280946e088a4a9120436444e62cf
   - enabled: 1
-    path: Assets/_Project/Scenes/Title Menu.unity
+    path: Assets/_Project/Scenes/Core/Title Menu.unity
     guid: dfbb050a349b11848974f127fab2c975
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 6e3db4253753a7d4e84b84f1e69268f1, type: 2}
