@@ -52,12 +52,21 @@ namespace PointNSheep.BakuEngine.Views
 		public void Refresh(ISaveSlotInfo saveSlot)
 		{
 			SaveSlotInfo = saveSlot;
-			slotNameLabel.text = slotIndexText.GetLocalizedString(SaveSlotInfo.Index + 1);
-			
-			var gameTime = SaveSlotInfo.GetHeaderInfoModule<GameTimeInfoModule>();
-			gameTimeLabel.text = gameTime != null ? gameTime?.GameTime.ToString("hh:mm:ss") : "--:--";
-			
-			icon.Refresh(saveSlot);
+			if (slotNameLabel != null)
+			{
+				slotNameLabel.text = slotIndexText.GetLocalizedString(SaveSlotInfo.Index + 1);
+			}
+
+			if (gameTimeLabel != null)
+			{
+				var gameTime = SaveSlotInfo.GetHeaderInfoModule<GameTimeInfoModule>();
+				gameTimeLabel.text = gameTime != null ? gameTime?.GameTime.ToString("hh:mm:ss") : "--:--";
+			}
+
+			if (icon != null)
+			{
+				icon.Refresh(saveSlot);
+			}
 
 			foreach (var toggle in isEmptyToggles) toggle.SetOn(SaveSlotInfo.IsEmptySlot);
 			Refreshed?.Invoke();

@@ -35,15 +35,21 @@ namespace PointNSheep.BakuEngine.Views.MainMenu
 		{
 			Debug.Log("MainMenuController initialized");
 			
-			_view.playDesktopButton.onClick.AddListener(OnPlayDesktopClicked);
-			_view.settingsButton.onClick.AddListener(OnSettingsClicked);
-			_view.exitDesktopButton.onClick.AddListener(OnExitDesktopClicked);
+			if(_view.playDesktopButton != null)
+				_view.playDesktopButton.onClick.AddListener(OnPlayDesktopClicked);
+			if(_view.settingsButton != null)
+				_view.settingsButton.onClick.AddListener(OnSettingsClicked);
+			if(_view.exitDesktopButton != null)
+				_view.exitDesktopButton.onClick.AddListener(OnExitDesktopClicked);
 		}
 		public void Dispose()
 		{
-			_view.playDesktopButton.onClick.RemoveListener(OnPlayDesktopClicked);
-			_view.settingsButton.onClick.RemoveListener(OnSettingsClicked);
-			_view.exitDesktopButton.onClick.RemoveListener(OnExitDesktopClicked);
+			if(_view.playDesktopButton != null)
+				_view.playDesktopButton.onClick.RemoveListener(OnPlayDesktopClicked);
+			if(_view.settingsButton != null)
+				_view.settingsButton.onClick.RemoveListener(OnSettingsClicked);
+			if(_view.exitDesktopButton != null)
+				_view.exitDesktopButton.onClick.RemoveListener(OnExitDesktopClicked);
 		}
 
 		private void OnExitDesktopClicked()

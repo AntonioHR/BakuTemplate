@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: ee4b915667d3c3c4ab5a40c26c9d65cd
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - LanaPixel
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: fe90c8b941189c348a7a485883bcf27a, type: 3}
+  customCharacters: 
+  fontRenderingMode: 2
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -171,6 +171,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7891175113462190903, guid: eee2f2da6ab7d0740919fb2a1c8a8a5a, type: 3}
+      propertyPath: '_scriptableObjectInstallers.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 3b0d104a01e98a4458339de8dd352cc8, type: 2}
+    - target: {fileID: 7891175113462190903, guid: eee2f2da6ab7d0740919fb2a1c8a8a5a, type: 3}
+      propertyPath: '_scriptableObjectInstallers.Array.data[4]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 3b0d104a01e98a4458339de8dd352cc8, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
