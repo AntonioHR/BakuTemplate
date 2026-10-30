@@ -7,20 +7,20 @@ using UnityEngine;
 
 namespace PointNSheep.BakuEngine.Collectibles
 {
-	[SessionService]
+	// [SessionService]
 	public class CollectibleService : PersistentBakuService<CollectiblesSaveData, CollectibleServiceConfigs>
 	{
 		private ICollectibleSet _nullSet;
-		private CollectibleSetValidator _collectibleSetValidator;
+		private ByChapterCollectibleSetValidator _byChapterCollectibleSetValidator;
 		private readonly Dictionary<CollectibleSetAsset, CollectibleSet> _setsByAsset;
 		private readonly CollectibleSet[] _includedSets;
 
-		public CollectibleService(PersistentModuleParameters<CollectiblesSaveData> saveParams, CollectibleServiceConfigs configs, CollectibleSetValidator collectibleSetValidator) 
+		public CollectibleService(PersistentModuleParameters<CollectiblesSaveData> saveParams, CollectibleServiceConfigs configs, ByChapterCollectibleSetValidator byChapterCollectibleSetValidator) 
 			: base(saveParams, configs)
 		{
-			_collectibleSetValidator = collectibleSetValidator;
+			_byChapterCollectibleSetValidator = byChapterCollectibleSetValidator;
 			ValidateAndFixState();
-			_setsByAsset = Configs.sets.ToDictionary(s=>s, s=>new CollectibleSet(s, GetSetSaveDataFor(s), included: collectibleSetValidator.IsIncludedInGame(s)));
+			_setsByAsset = Configs.sets.ToDictionary(s=>s, s=>new CollectibleSet(s, GetSetSaveDataFor(s), included: byChapterCollectibleSetValidator.IsIncludedInGame(s)));
 			_nullSet = new NullCollectibleSet();
 			_includedSets = _setsByAsset.Select(kvp=>kvp.Value).Where(s => s.Included).ToArray();
 		}

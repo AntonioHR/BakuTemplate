@@ -22,19 +22,19 @@ namespace PointNSheep.BakuEngine.Views.ChapterSelect.LevelSelectView
 		private List<ChapterData> _models;
 		private ChapterSelection _selection;
 		private readonly SignalBus _signalBus;
-		private readonly ChapterLifecycleManager _lifecycleManager;
+		private readonly ChapterLifecycleService _lifecycleService;
 		private bool _triggeredChapterStart;
 		public ChapterData SelectedElement => _selection.Selection;
 
 		public LevelSelectViewController(
 			LevelSelectPopupView view, 
 			ChapterRoomPanelController chapterRoomPanelController, 
-			SignalBus signalBus, ChapterLifecycleManager lifecycleManager, ILevelSelectDataSource dataSource)
+			SignalBus signalBus, ChapterLifecycleService lifecycleService, ILevelSelectDataSource dataSource)
 		{
 			_view = view;
 			_chapterRoomPanelController = chapterRoomPanelController;
 			_signalBus = signalBus;
-			_lifecycleManager = lifecycleManager;
+			_lifecycleService = lifecycleService;
 			_dataSource = dataSource;
 		}
 
@@ -87,7 +87,7 @@ namespace PointNSheep.BakuEngine.Views.ChapterSelect.LevelSelectView
 
 			PnSDebugging.Assert(chapter != null, "Chapter is null!");
 			AwaitableExtensions.FireAndForget(()=>
-				_lifecycleManager.StartChapter(new ChapterStartParams(chapter, roomId)));
+				_lifecycleService.StartChapter(new ChapterStartParams(chapter, roomId)));
 			// Close();
 		}
 	}

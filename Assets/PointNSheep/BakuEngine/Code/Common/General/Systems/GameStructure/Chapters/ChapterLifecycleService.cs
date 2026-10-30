@@ -9,8 +9,8 @@ using Zenject;
 
 namespace PointNSheep.BakuEngine.GameStructure.Chapters
 {
-	[SessionService]
-	public class ChapterLifecycleManager : BakuService<ChapterFlowConfigs>, IChapterFlowManager
+	// [SessionService]
+	public class ChapterLifecycleService : BakuService<ChapterFlowConfigs>, IChapterFlowManager
 	{
 		private readonly ISceneLoader _sceneLoader;
 		private readonly SignalBus _signalBus;
@@ -19,7 +19,7 @@ namespace PointNSheep.BakuEngine.GameStructure.Chapters
 
 		public IChapterDefinition ActiveChapterDefinition { get; private set; }
 		
-		public ChapterLifecycleManager(
+		public ChapterLifecycleService(
 			ChapterFlowConfigs configs, 
 			ISceneLoader sceneLoader, ISessionLifecycleService sessionService, SignalBus signalBus,
 			[InjectOptional(Id = RunFromIds.ActiveChapter)] IChapterDefinition activeChapterDefinition, IChapterTransitionsPresenter chapterTransitionsPresenter, SessionFlowManager sessionFlowManager) :

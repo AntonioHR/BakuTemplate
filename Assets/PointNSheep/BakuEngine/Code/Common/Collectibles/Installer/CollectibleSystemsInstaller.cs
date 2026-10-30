@@ -6,7 +6,7 @@ namespace PointNSheep.BakuEngine.Collectibles
 	{
 		public override void InstallBindings()
 		{
-			Container.Bind<CollectibleSetValidator>().AsSingle();
+			Container.Bind<ByChapterCollectibleSetValidator>().AsSingle();
 		}
 	}
 }

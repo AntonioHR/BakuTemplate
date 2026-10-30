@@ -5,12 +5,12 @@ using Zenject;
 
 namespace PointNSheep.BakuEngine.Collectibles
 {
-	public class CollectibleSetValidator
+	public class ByChapterCollectibleSetValidator
 	{
 		private readonly ProjectChaptersInfoService _chaptersInfoService;
 		private HashSet<CollectibleSetAsset> _includedAssets;
 
-		public CollectibleSetValidator(ProjectChaptersInfoService chaptersInfoService)
+		public ByChapterCollectibleSetValidator(ProjectChaptersInfoService chaptersInfoService)
 		{
 			_chaptersInfoService = chaptersInfoService;
 		}

@@ -12,15 +12,15 @@ namespace PointNSheep.BakuEngine.Views.ChapterSelect.ChapterStarterView
 	public class ChapterStarterViewController : PopupViewViewController<ChapterStarterPopupView>, IDisposable
 	{
 		private readonly ChapterStarterPopupView _popupView;
-		private readonly ChapterLifecycleManager _lifecycleManager;
+		private readonly ChapterLifecycleService _lifecycleService;
 		private readonly SignalBus _signalBus;
 		private List<ChapterData> _viewModels;
 		private readonly ILevelSelectDataSource _dataSource;
 
-		public ChapterStarterViewController(ChapterStarterPopupView popupView, ChapterLifecycleManager lifecycleManager, SignalBus signalBus, IEnumerable<IChapterDefinition> chapters, ILevelSelectDataSource dataSource)
+		public ChapterStarterViewController(ChapterStarterPopupView popupView, ChapterLifecycleService lifecycleService, SignalBus signalBus, IEnumerable<IChapterDefinition> chapters, ILevelSelectDataSource dataSource)
 		{
 			_popupView = popupView;
-			_lifecycleManager = lifecycleManager;
+			_lifecycleService = lifecycleService;
 			_signalBus = signalBus;
 			_dataSource = dataSource;
 			Debug.Log("ChapterSelectController Created");
@@ -45,7 +45,7 @@ namespace PointNSheep.BakuEngine.Views.ChapterSelect.ChapterStarterView
 			var chapter = obj.ChapterDefinition;
 
 			AwaitableExtensions.FireAndForget(()=>
-					_lifecycleManager.StartChapter(new ChapterStartParams(chapter, obj.StartingRoom?.RoomId)));
+					_lifecycleService.StartChapter(new ChapterStartParams(chapter, obj.StartingRoom?.RoomId)));
 			Close();
 		}
 	}
