@@ -33,6 +33,11 @@ namespace PointNSheep.BakuEngine.CharacterControls {
             BuildStateMachine();
         }
 
+        private void Start()
+        {
+            directionInput.action.Enable();
+        }
+
         private void BuildStateMachine()
         {
             _stateMachineContext = new PlayerMoverStateMachineContext(this);

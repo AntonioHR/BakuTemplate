@@ -13,6 +13,7 @@ namespace PointNSheep.BakuEngine.CharacterControls.Core
         IMovingChar _char;
         Animator _animator;
         private Observable<bool> _flipVar;
+        public SpriteRenderer mainSpriteOverride;
         public SpriteRenderer[] extraSprites;
         public bool fixateDirection;
         public bool invertFlip;
@@ -45,7 +46,7 @@ namespace PointNSheep.BakuEngine.CharacterControls.Core
         private void FindFlippableObjects()
         {
             _flipBehaviours = GetComponents<IFlippable>();
-            _spr = GetComponent<SpriteRenderer>();
+            _spr = mainSpriteOverride != null ? mainSpriteOverride : GetComponentInChildren<SpriteRenderer>();
         }
 
 
