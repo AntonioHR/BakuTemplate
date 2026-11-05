@@ -21,7 +21,7 @@ namespace PointNSheep.BakuEngine.GameStructure.GameSessions.Installers
 		public MockSessionParams sessionParams;
 		public override void InstallBindings()
 		{
-			if (SceneUtils.IsSceneActive(coreScenesConfigs.mainMenuScene) || SceneUtils.IsSceneActive(coreScenesConfigs.bootScene))
+			if (SceneUtils.IsSceneActive(coreScenesConfigs.mainMenuScene.Path) || SceneUtils.IsSceneActive(coreScenesConfigs.bootScene.Path))
 				return;
 			
 			PnSDebugging.Log($"Booting from a scene where Session should already be started, setting up the Run from Session Installer", category:"BOOT");

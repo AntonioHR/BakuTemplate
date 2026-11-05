@@ -17,21 +17,21 @@ namespace PointNSheep.BakuEngine.GameStructure.CoreScenes
 
 		public async Awaitable LoadMainMenu()
 		{
-			await _sceneLoader.LoadMainScene(Configs.mainMenuScene);
+			await _sceneLoader.LoadMainScene(Configs.mainMenuScene.Path);
 		}
 		
 		public async Awaitable LoadSessionRoot()
 		{
-			await _sceneLoader.LoadMainScene(Configs.sessionRootScene);
+			await _sceneLoader.LoadMainScene(Configs.sessionRootScene.Path);
 		}
 		
 		public async Awaitable LoadSessionContext()
 		{
-			await _sceneLoader.LoadExtraScene(Configs.sessionContextScene);
+			await _sceneLoader.LoadExtraScene(Configs.sessionContextScene.Path);
 		}
 		public async Awaitable UnloadSessionContext()
 		{
-			await _sceneLoader.UnloadExtraScene(Configs.sessionContextScene);
+			await _sceneLoader.UnloadExtraScene(Configs.sessionContextScene.Path);
 		}
 	}
 }

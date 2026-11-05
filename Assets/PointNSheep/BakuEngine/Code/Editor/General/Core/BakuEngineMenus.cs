@@ -42,7 +42,7 @@ namespace PointNSheep.BakuEngine.Editor.Editor.Core
 		{
 			var coreSceneConfigs = BakuConfigs.FindByResource<CoreScenesConfigs>();
 			EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo();
-			EditorSceneManager.OpenScene(coreSceneConfigs.mainMenuScene, OpenSceneMode.Single);
+			EditorSceneManager.OpenScene(coreSceneConfigs.mainMenuScene.Path, OpenSceneMode.Single);
 		}
 		[MenuItem("BakuEngine/Scenes/Room Contexts")]
 		private static void OpenRoomContext()
@@ -50,7 +50,7 @@ namespace PointNSheep.BakuEngine.Editor.Editor.Core
 			var coreSceneConfigs = BakuConfigs.FindByResource<CoreScenesConfigs>();
 			var chapterConfigs = BakuConfigs.FindByResource<ChapterFlowConfigs>();
 			EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo();
-			EditorSceneManager.OpenScene(coreSceneConfigs.sessionContextScene, OpenSceneMode.Single);
+			EditorSceneManager.OpenScene(coreSceneConfigs.sessionContextScene.Path, OpenSceneMode.Single);
 			EditorSceneManager.OpenScene(chapterConfigs.chapterContextScene, OpenSceneMode.Additive);
 		}
 	}

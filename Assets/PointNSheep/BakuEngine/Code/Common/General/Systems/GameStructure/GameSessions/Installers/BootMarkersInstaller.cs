@@ -39,7 +39,7 @@ namespace PointNSheep.BakuEngine.GameStructure.GameSessions.Installers
 		private bool CheckRanFromSession()
 		{
 			var configs = BakuConfigs.FindByResource<CoreScenesConfigs>();
-			return SceneUtils.IsSceneActive(configs.sessionContextScene);
+			return SceneUtils.IsSceneActive(configs.sessionContextScene.Path);
 		}
 	}
 }
