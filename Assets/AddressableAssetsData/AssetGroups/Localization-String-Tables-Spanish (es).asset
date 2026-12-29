@@ -21,15 +21,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-es
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8badb22d9be550a4aa310c4c6f24de91
-    m_Address: YarnDialogue_es
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale-es
-    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: 177dac908ca26084bb08e9b5b506e7b8, type: 2}
   m_SchemaSet:
     m_Schemas:
     - {fileID: 11400000, guid: c77d44401e1650549be9c118facac850, type: 2}
     - {fileID: 11400000, guid: c8c263fb1d79d074dafcfc278d88fbb2, type: 2}
+    m_SchemaDisplayOrder: []
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

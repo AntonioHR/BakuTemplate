@@ -20,7 +20,7 @@ namespace Plugins.Navigation2D
         {
             // usable for navmesh generation if not trigger and if navigation static
             bool navstatic =
-                GameObjectUtility.AreStaticEditorFlagsSet(co.gameObject, StaticEditorFlags.NavigationStatic);
+                GameObjectUtility.AnyStaticEditorFlagsSet(co.gameObject, StaticEditorFlags.NavigationStatic);
             return navstatic && co.enabled && !co.isTrigger;
         }
 
