@@ -86,13 +86,15 @@ namespace PointNSheep.BakuEngine.Input
 			// Debug.Log($"Button Pressed on device {control.device.description}: {control.displayName}");
 			var device = control.device;
 			var scheme = ResolveScheme(device);
-			if (scheme != null && scheme != user.controlScheme)
+			if (scheme != null)
 			{
-				Debug.Log($"Activating control scheme {scheme.Value.name}");
-				user.ActivateControlScheme(scheme.Value);
-				_switchTimer = Timer.CreateWithCountdown(0.5f, Timer.TimeMode.Real);
 				_userService.PairDevice(device);
-				_userService.SetControlScheme(scheme.Value);
+				if (scheme != user.controlScheme) {
+					Debug.Log($"Activating control scheme {scheme.Value.name}");
+					user.ActivateControlScheme(scheme.Value);
+					_switchTimer = Timer.CreateWithCountdown(0.5f, Timer.TimeMode.Real);
+					_userService.SetControlScheme(scheme.Value);
+				}
 			}
 		}
 		private void ObservableSchemeId_Changed(ControlSchemeId previousValue, ControlSchemeId newValue)
