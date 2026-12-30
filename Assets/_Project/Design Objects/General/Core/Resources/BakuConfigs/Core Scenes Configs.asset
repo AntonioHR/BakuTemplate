@@ -12,7 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ab9963e02894eec87bf257022fae044, type: 3}
   m_Name: Core Scenes Configs
   m_EditorClassIdentifier: PointNSheep.BakuEngine::PointNSheep.BakuEngine.GameStructure.CoreScenes.CoreScenesConfigs
-  bootScene: Assets/PointNSheep/BakuEngine/Scenes/Splash.unity
-  mainMenuScene: Assets/_Project/Scenes/Title Menu.unity
-  sessionContextScene: Assets/_Project/Scenes/Contexts/Context_Session.unity
-  sessionRootScene: Assets/_Project/Scenes/Session Menu.unity
+  bootScene:
+    asset: {fileID: 102900000, guid: 1aaaeb3070dd3fb4296b20f02aac16a2, type: 3}
+    guid: 1aaaeb3070dd3fb4296b20f02aac16a2
+  mainMenuScene:
+    asset: {fileID: 102900000, guid: dfbb050a349b11848974f127fab2c975, type: 3}
+    guid: dfbb050a349b11848974f127fab2c975
+  sessionContextScene:
+    asset: {fileID: 102900000, guid: 1da1391147ca06941b896ea4440fd9fa, type: 3}
+    guid: 1da1391147ca06941b896ea4440fd9fa
+  sessionRootScene:
+    asset: {fileID: 102900000, guid: c1c3280946e088a4a9120436444e62cf, type: 3}
+    guid: c1c3280946e088a4a9120436444e62cf

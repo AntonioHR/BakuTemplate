@@ -15,5 +15,3 @@ MonoBehaviour:
   DefaultContracts:
   - ContractName: Session
     Scene: {fileID: 102900000, guid: 1da1391147ca06941b896ea4440fd9fa, type: 3}
-  - ContractName: Chapter
-    Scene: {fileID: 102900000, guid: b4d5cf06998b1c34abdfe81b3460d2d1, type: 3}
