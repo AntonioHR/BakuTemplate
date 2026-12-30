@@ -140,5 +140,13 @@ namespace PointNSheep.BakuEngine.CharacterControls {
                 target.SetFreeMoveEnabled(value);
             }
         }
+
+        public Vector2 ReadMoveInput() {
+
+            if(debugMovement.magnitude > 0.01f)
+                return debugMovement.normalized;
+            // return Keyboard.current[Key.A].isPressed ? Vector2.left : Keyboard.current[Key.D].isPressed ? Vector2.right : Vector2.zero;
+            return directionInput.action.ReadValue<Vector2>();
+        }
     }
 }
